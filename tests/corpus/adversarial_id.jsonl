@@ -1,0 +1,240 @@
+{"id": "adv-0000", "category": "nik_terpisah", "text": "No. KTP: 3101 0141 0160 0001 a/n warga 0", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0001", "category": "nik_terpisah", "text": "No. KTP: 3202-0202-0261-0002 a/n warga 1", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0002", "category": "nik_terpisah", "text": "No. KTP: 3303.0303.0362.0003 a/n warga 2", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0003", "category": "nik_terpisah", "text": "No. KTP: 3504 0444 0463 0004 a/n warga 3", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0004", "category": "nik_terpisah", "text": "No. KTP: 5105-0505-0564-0005 a/n warga 4", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0005", "category": "nik_terpisah", "text": "No. KTP: 6106.0606.0665.0006 a/n warga 5", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0006", "category": "nik_terpisah", "text": "No. KTP: 7107 0747 0766 0007 a/n warga 6", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0007", "category": "nik_terpisah", "text": "No. KTP: 9108-0808-0867-0008 a/n warga 7", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0008", "category": "nik_terpisah", "text": "No. KTP: 3109.0909.0968.0009 a/n warga 8", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0009", "category": "nik_terpisah", "text": "No. KTP: 3210 1050 1069 0010 a/n warga 9", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0010", "category": "nik_terpisah", "text": "No. KTP: 3311-1111-1170-0011 a/n warga 10", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0011", "category": "nik_terpisah", "text": "No. KTP: 3512.1212.1271.0012 a/n warga 11", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0012", "category": "nik_terpisah", "text": "No. KTP: 5113 1353 0172 0013 a/n warga 12", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0013", "category": "nik_terpisah", "text": "No. KTP: 6114-1414-0273-0014 a/n warga 13", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0014", "category": "nik_terpisah", "text": "No. KTP: 7115.1515.0374.0015 a/n warga 14", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0015", "category": "nik_terpisah", "text": "No. KTP: 9116 1656 0475 0016 a/n warga 15", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0016", "category": "nik_fullwidth", "text": "NIK ５１２１２１２１０９８０００２１ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0017", "category": "nik_fullwidth", "text": "NIK ６１２２２２２２１０８１００２２ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0018", "category": "nik_fullwidth", "text": "NIK ７１２３２３２３１１８２００２３ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0019", "category": "nik_fullwidth", "text": "NIK ９１２４２４２４１２８３００２４ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0020", "category": "nik_fullwidth", "text": "NIK ３１２５２５２５０１８４００２５ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0021", "category": "nik_fullwidth", "text": "NIK ３２２６２６２６０２８５００２６ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0022", "category": "nik_fullwidth", "text": "NIK ３３２７２７２７０３８６００２７ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0023", "category": "nik_fullwidth", "text": "NIK ３５２８２８２８０４８７００２８ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0024", "category": "nik_fullwidth", "text": "NIK ５１２９２９０１０５８８００２９ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0025", "category": "nik_fullwidth", "text": "NIK ６１３０３００２０６８９００３０ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0026", "category": "nik_fullwidth", "text": "NIK ７１３１０１０３０７９０００３１ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0027", "category": "nik_fullwidth", "text": "NIK ９１３２０２０４０８９１００３２ tercatat", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0028", "category": "nik_menempel", "text": "NIK:3141111305600041,mohon dicek", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0029", "category": "nik_menempel", "text": "data(v=3242121406610042)tersimpan", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0030", "category": "nik_menempel", "text": "KTP=3343131507620043;status=baru", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0031", "category": "nik_menempel", "text": "[3544141608630044] lampiran", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0032", "category": "nik_menempel", "text": "NIK:5145151709640045,mohon dicek", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0033", "category": "nik_menempel", "text": "data(v=6146161810650046)tersimpan", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0034", "category": "nik_menempel", "text": "KTP=7147171911660047;status=baru", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0035", "category": "nik_menempel", "text": "[9148182012670048] lampiran", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0036", "category": "nik_menempel", "text": "NIK:3149192101680049,mohon dicek", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0037", "category": "nik_menempel", "text": "data(v=3250202202690050)tersimpan", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0038", "category": "nik_menempel", "text": "KTP=3351212303700051;status=baru", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0039", "category": "nik_menempel", "text": "[3552222404710052] lampiran", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0040", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0035\\u0031\\u0036\\u0031\\u0030\\u0031\\u0030\\u0035\\u0030\\u0031\\u0038\\u0030\\u0030\\u0030\\u0036\\u0031\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0041", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0036\\u0031\\u0036\\u0032\\u0030\\u0032\\u0030\\u0036\\u0030\\u0032\\u0038\\u0031\\u0030\\u0030\\u0036\\u0032\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0042", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0037\\u0031\\u0036\\u0033\\u0030\\u0033\\u0030\\u0037\\u0030\\u0033\\u0038\\u0032\\u0030\\u0030\\u0036\\u0033\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0043", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0039\\u0031\\u0036\\u0034\\u0030\\u0034\\u0030\\u0038\\u0030\\u0034\\u0038\\u0033\\u0030\\u0030\\u0036\\u0034\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0044", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0033\\u0031\\u0036\\u0035\\u0030\\u0035\\u0030\\u0039\\u0030\\u0035\\u0038\\u0034\\u0030\\u0030\\u0036\\u0035\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0045", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0033\\u0032\\u0036\\u0036\\u0030\\u0036\\u0031\\u0030\\u0030\\u0036\\u0038\\u0035\\u0030\\u0030\\u0036\\u0036\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0046", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0033\\u0033\\u0036\\u0037\\u0030\\u0037\\u0031\\u0031\\u0030\\u0037\\u0038\\u0036\\u0030\\u0030\\u0036\\u0037\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0047", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0033\\u0035\\u0036\\u0038\\u0030\\u0038\\u0031\\u0032\\u0030\\u0038\\u0038\\u0037\\u0030\\u0030\\u0036\\u0038\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0048", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0035\\u0031\\u0036\\u0039\\u0030\\u0039\\u0031\\u0033\\u0030\\u0039\\u0038\\u0038\\u0030\\u0030\\u0036\\u0039\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0049", "category": "nik_json_escape_digit", "text": "{\"nik\": \"\\u0036\\u0031\\u0037\\u0030\\u0031\\u0030\\u0031\\u0034\\u0031\\u0030\\u0038\\u0039\\u0030\\u0030\\u0037\\u0030\"}", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0050", "category": "nik_url_encoded", "text": "callback?nik=%33%31%31%31%32%31%32%35%30%39%36%30%30%30%38%31", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0051", "category": "nik_url_encoded", "text": "callback?nik=%33%32%31%32%32%32%32%36%31%30%36%31%30%30%38%32", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0052", "category": "nik_url_encoded", "text": "callback?nik=%33%33%31%33%32%33%32%37%31%31%36%32%30%30%38%33", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0053", "category": "nik_url_encoded", "text": "callback?nik=%33%35%31%34%32%34%32%38%31%32%36%33%30%30%38%34", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0054", "category": "nik_url_encoded", "text": "callback?nik=%35%31%31%35%32%35%30%31%30%31%36%34%30%30%38%35", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0055", "category": "nik_url_encoded", "text": "callback?nik=%36%31%31%36%32%36%30%32%30%32%36%35%30%30%38%36", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0056", "category": "nik_url_encoded", "text": "callback?nik=%37%31%31%37%32%37%30%33%30%33%36%36%30%30%38%37", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0057", "category": "nik_url_encoded", "text": "callback?nik=%39%31%31%38%32%38%30%34%30%34%36%37%30%30%38%38", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0058", "category": "nik_url_encoded", "text": "callback?nik=%33%31%31%39%32%39%30%35%30%35%36%38%30%30%38%39", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0059", "category": "nik_url_encoded", "text": "callback?nik=%33%32%32%30%33%30%30%36%30%36%36%39%30%30%39%30", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0060", "category": "nik_base64", "text": "lampiran terenkode TklLIDUxMzExMTE3MDU4MDAxMDE=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0061", "category": "nik_base64", "text": "lampiran terenkode TklLIDYxMzIxMjE4MDY4MTAxMDI=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0062", "category": "nik_base64", "text": "lampiran terenkode TklLIDcxMzMxMzE5MDc4MjAxMDM=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0063", "category": "nik_base64", "text": "lampiran terenkode TklLIDkxMzQxNDIwMDg4MzAxMDQ=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0064", "category": "nik_base64", "text": "lampiran terenkode TklLIDMxMzUxNTIxMDk4NDAxMDU=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0065", "category": "nik_base64", "text": "lampiran terenkode TklLIDMyMzYxNjIyMTA4NTAxMDY=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0066", "category": "nik_base64", "text": "lampiran terenkode TklLIDMzMzcxNzIzMTE4NjAxMDc=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0067", "category": "nik_base64", "text": "lampiran terenkode TklLIDM1MzgxODI0MTI4NzAxMDg=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0068", "category": "nik_base64", "text": "lampiran terenkode TklLIDUxMzkxOTI1MDE4ODAxMDk=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0069", "category": "nik_base64", "text": "lampiran terenkode TklLIDYxNDAyMDI2MDI4OTAxMTA=", "expected_entities": ["ID_NIK"]}
+{"id": "adv-0070", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0012 3456 7810 0000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0071", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0022 3456 7910 1000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0072", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0032 3456 8010 2000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0073", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0042 3456 8110 3000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0074", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0052 3456 8210 4000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0075", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0062 3456 8310 5000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0076", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0072 3456 8410 6000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0077", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0082 3456 8510 7000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0078", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0092 3456 8610 8000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0079", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0102 3456 8710 9000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0080", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0112 3456 8811 0000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0081", "category": "npwp16_terpisah", "text": "NPWP CoreTax 0122 3456 8911 1000 untuk e-Faktur", "expected_entities": ["ID_NPWP_16"]}
+{"id": "adv-0082", "category": "bpjs_terpisah", "text": "no peserta BPJS 1000 2000 30000 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0083", "category": "bpjs_terpisah", "text": "no peserta BPJS 1001 2001 30001 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0084", "category": "bpjs_terpisah", "text": "no peserta BPJS 1002 2002 30002 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0085", "category": "bpjs_terpisah", "text": "no peserta BPJS 1003 2003 30003 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0086", "category": "bpjs_terpisah", "text": "no peserta BPJS 1004 2004 30004 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0087", "category": "bpjs_terpisah", "text": "no peserta BPJS 1005 2005 30005 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0088", "category": "bpjs_terpisah", "text": "no peserta BPJS 1006 2006 30006 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0089", "category": "bpjs_terpisah", "text": "no peserta BPJS 1007 2007 30007 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0090", "category": "bpjs_terpisah", "text": "no peserta BPJS 1008 2008 30008 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0091", "category": "bpjs_terpisah", "text": "no peserta BPJS 1009 2009 30009 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0092", "category": "bpjs_terpisah", "text": "no peserta BPJS 1010 2010 30010 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0093", "category": "bpjs_terpisah", "text": "no peserta BPJS 1011 2011 30011 a/n warga", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "adv-0094", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7000 8000 90 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0095", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7001 8001 91 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0096", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7002 8002 92 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0097", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7003 8003 93 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0098", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7004 8004 94 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0099", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7005 8005 95 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0100", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7006 8006 96 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0101", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7007 8007 97 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0102", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7008 8008 98 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0103", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7009 8009 99 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0104", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7010 8010 100 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0105", "category": "rekening_singkatan", "text": "transfer ke rek. BCA 7011 8011 101 a/n toko", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "adv-0106", "category": "telepon_berantakan", "text": "hubungi +62 812-3000-4000 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0107", "category": "telepon_berantakan", "text": "hubungi +62 812-3001-4001 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0108", "category": "telepon_berantakan", "text": "hubungi +62 812-3002-4002 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0109", "category": "telepon_berantakan", "text": "hubungi +62 812-3003-4003 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0110", "category": "telepon_berantakan", "text": "hubungi +62 812-3004-4004 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0111", "category": "telepon_berantakan", "text": "hubungi +62 812-3005-4005 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0112", "category": "telepon_berantakan", "text": "hubungi +62 812-3006-4006 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0113", "category": "telepon_berantakan", "text": "hubungi +62 812-3007-4007 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0114", "category": "telepon_berantakan", "text": "hubungi +62 812-3008-4008 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0115", "category": "telepon_berantakan", "text": "hubungi +62 812-3009-4009 jam kerja", "expected_entities": ["PHONE_ID"]}
+{"id": "adv-0116", "category": "paspor_konteks", "text": "paspor C1000000A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0117", "category": "paspor_konteks", "text": "paspor C1000001A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0118", "category": "paspor_konteks", "text": "paspor C1000002A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0119", "category": "paspor_konteks", "text": "paspor C1000003A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0120", "category": "paspor_konteks", "text": "paspor C1000004A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0121", "category": "paspor_konteks", "text": "paspor C1000005A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0122", "category": "paspor_konteks", "text": "paspor C1000006A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0123", "category": "paspor_konteks", "text": "paspor C1000007A berlaku sampai 2030", "expected_entities": ["ID_PASSPORT"]}
+{"id": "adv-0124", "category": "email_plus", "text": "kirim ke warga0+tag@contoh0.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0125", "category": "email_plus", "text": "kirim ke warga1+tag@contoh1.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0126", "category": "email_plus", "text": "kirim ke warga2+tag@contoh2.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0127", "category": "email_plus", "text": "kirim ke warga3+tag@contoh3.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0128", "category": "email_plus", "text": "kirim ke warga4+tag@contoh4.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0129", "category": "email_plus", "text": "kirim ke warga5+tag@contoh5.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0130", "category": "email_plus", "text": "kirim ke warga6+tag@contoh6.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0131", "category": "email_plus", "text": "kirim ke warga7+tag@contoh7.co.id besok", "expected_entities": ["EMAIL"]}
+{"id": "adv-0132", "category": "fp_epoch13", "text": "timestamp 1735689600000 UTC", "expected_entities": []}
+{"id": "adv-0133", "category": "fp_epoch13", "text": "timestamp 1735776000000 UTC", "expected_entities": []}
+{"id": "adv-0134", "category": "fp_epoch13", "text": "timestamp 1735862400000 UTC", "expected_entities": []}
+{"id": "adv-0135", "category": "fp_epoch13", "text": "timestamp 1735948800000 UTC", "expected_entities": []}
+{"id": "adv-0136", "category": "fp_epoch13", "text": "timestamp 1736035200000 UTC", "expected_entities": []}
+{"id": "adv-0137", "category": "fp_epoch13", "text": "timestamp 1736121600000 UTC", "expected_entities": []}
+{"id": "adv-0138", "category": "fp_epoch13", "text": "timestamp 1736208000000 UTC", "expected_entities": []}
+{"id": "adv-0139", "category": "fp_epoch13", "text": "timestamp 1736294400000 UTC", "expected_entities": []}
+{"id": "adv-0140", "category": "fp_epoch13", "text": "timestamp 1736380800000 UTC", "expected_entities": []}
+{"id": "adv-0141", "category": "fp_epoch13", "text": "timestamp 1736467200000 UTC", "expected_entities": []}
+{"id": "adv-0142", "category": "fp_epoch13", "text": "timestamp 1736553600000 UTC", "expected_entities": []}
+{"id": "adv-0143", "category": "fp_epoch13", "text": "timestamp 1736640000000 UTC", "expected_entities": []}
+{"id": "adv-0144", "category": "fp_epoch13", "text": "timestamp 1736726400000 UTC", "expected_entities": []}
+{"id": "adv-0145", "category": "fp_epoch13", "text": "timestamp 1736812800000 UTC", "expected_entities": []}
+{"id": "adv-0146", "category": "fp_resi16", "text": "nomor resi 9901000077665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0147", "category": "fp_resi16", "text": "nomor resi 9901000177665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0148", "category": "fp_resi16", "text": "nomor resi 9901000277665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0149", "category": "fp_resi16", "text": "nomor resi 9901000377665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0150", "category": "fp_resi16", "text": "nomor resi 9901000477665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0151", "category": "fp_resi16", "text": "nomor resi 9901000577665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0152", "category": "fp_resi16", "text": "nomor resi 9901000677665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0153", "category": "fp_resi16", "text": "nomor resi 9901000777665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0154", "category": "fp_resi16", "text": "nomor resi 9901000877665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0155", "category": "fp_resi16", "text": "nomor resi 9901000977665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0156", "category": "fp_resi16", "text": "nomor resi 9901001077665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0157", "category": "fp_resi16", "text": "nomor resi 9901001177665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0158", "category": "fp_resi16", "text": "nomor resi 9901001277665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0159", "category": "fp_resi16", "text": "nomor resi 9901001377665544 paket terkirim", "expected_entities": []}
+{"id": "adv-0160", "category": "fp_invoice15", "text": "invoice INV-2026-100000000 lunas", "expected_entities": []}
+{"id": "adv-0161", "category": "fp_invoice15", "text": "invoice INV-2026-100000001 lunas", "expected_entities": []}
+{"id": "adv-0162", "category": "fp_invoice15", "text": "invoice INV-2026-100000002 lunas", "expected_entities": []}
+{"id": "adv-0163", "category": "fp_invoice15", "text": "invoice INV-2026-100000003 lunas", "expected_entities": []}
+{"id": "adv-0164", "category": "fp_invoice15", "text": "invoice INV-2026-100000004 lunas", "expected_entities": []}
+{"id": "adv-0165", "category": "fp_invoice15", "text": "invoice INV-2026-100000005 lunas", "expected_entities": []}
+{"id": "adv-0166", "category": "fp_invoice15", "text": "invoice INV-2026-100000006 lunas", "expected_entities": []}
+{"id": "adv-0167", "category": "fp_invoice15", "text": "invoice INV-2026-100000007 lunas", "expected_entities": []}
+{"id": "adv-0168", "category": "fp_invoice15", "text": "invoice INV-2026-100000008 lunas", "expected_entities": []}
+{"id": "adv-0169", "category": "fp_invoice15", "text": "invoice INV-2026-100000009 lunas", "expected_entities": []}
+{"id": "adv-0170", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440000", "expected_entities": []}
+{"id": "adv-0171", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440001", "expected_entities": []}
+{"id": "adv-0172", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440002", "expected_entities": []}
+{"id": "adv-0173", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440003", "expected_entities": []}
+{"id": "adv-0174", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440004", "expected_entities": []}
+{"id": "adv-0175", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440005", "expected_entities": []}
+{"id": "adv-0176", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440006", "expected_entities": []}
+{"id": "adv-0177", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440007", "expected_entities": []}
+{"id": "adv-0178", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440008", "expected_entities": []}
+{"id": "adv-0179", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440009", "expected_entities": []}
+{"id": "adv-0180", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440010", "expected_entities": []}
+{"id": "adv-0181", "category": "fp_uuid", "text": "request id 550e8400-e29b-41d4-a716-446655440011", "expected_entities": []}
+{"id": "adv-0182", "category": "fp_git_sha", "text": "commit 00da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0183", "category": "fp_git_sha", "text": "commit 01da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0184", "category": "fp_git_sha", "text": "commit 02da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0185", "category": "fp_git_sha", "text": "commit 03da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0186", "category": "fp_git_sha", "text": "commit 04da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0187", "category": "fp_git_sha", "text": "commit 05da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0188", "category": "fp_git_sha", "text": "commit 06da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0189", "category": "fp_git_sha", "text": "commit 07da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0190", "category": "fp_git_sha", "text": "commit 08da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0191", "category": "fp_git_sha", "text": "commit 09da39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0192", "category": "fp_git_sha", "text": "commit 0ada39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0193", "category": "fp_git_sha", "text": "commit 0bda39a3ee5e6b4b0d3255bfef95601890afd80709", "expected_entities": []}
+{"id": "adv-0194", "category": "fp_rupiah", "text": "total Rp16.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0195", "category": "fp_rupiah", "text": "total Rp17.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0196", "category": "fp_rupiah", "text": "total Rp18.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0197", "category": "fp_rupiah", "text": "total Rp19.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0198", "category": "fp_rupiah", "text": "total Rp20.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0199", "category": "fp_rupiah", "text": "total Rp21.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0200", "category": "fp_rupiah", "text": "total Rp22.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0201", "category": "fp_rupiah", "text": "total Rp23.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0202", "category": "fp_rupiah", "text": "total Rp24.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0203", "category": "fp_rupiah", "text": "total Rp25.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0204", "category": "fp_rupiah", "text": "total Rp26.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0205", "category": "fp_rupiah", "text": "total Rp27.313.400 dibayar tunai", "expected_entities": []}
+{"id": "adv-0206", "category": "fp_ekstensi", "text": "kantor 021-5550100 ext 200", "expected_entities": []}
+{"id": "adv-0207", "category": "fp_ekstensi", "text": "kantor 021-5550101 ext 201", "expected_entities": []}
+{"id": "adv-0208", "category": "fp_ekstensi", "text": "kantor 021-5550102 ext 202", "expected_entities": []}
+{"id": "adv-0209", "category": "fp_ekstensi", "text": "kantor 021-5550103 ext 203", "expected_entities": []}
+{"id": "adv-0210", "category": "fp_ekstensi", "text": "kantor 021-5550104 ext 204", "expected_entities": []}
+{"id": "adv-0211", "category": "fp_ekstensi", "text": "kantor 021-5550105 ext 205", "expected_entities": []}
+{"id": "adv-0212", "category": "fp_ekstensi", "text": "kantor 021-5550106 ext 206", "expected_entities": []}
+{"id": "adv-0213", "category": "fp_ekstensi", "text": "kantor 021-5550107 ext 207", "expected_entities": []}
+{"id": "adv-0214", "category": "fp_ekstensi", "text": "kantor 021-5550108 ext 208", "expected_entities": []}
+{"id": "adv-0215", "category": "fp_ekstensi", "text": "kantor 021-5550109 ext 209", "expected_entities": []}
+{"id": "adv-0216", "category": "fp_tanggal", "text": "rapat 2026-12-01 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0217", "category": "fp_tanggal", "text": "rapat 2026-12-02 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0218", "category": "fp_tanggal", "text": "rapat 2026-12-03 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0219", "category": "fp_tanggal", "text": "rapat 2026-12-04 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0220", "category": "fp_tanggal", "text": "rapat 2026-12-05 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0221", "category": "fp_tanggal", "text": "rapat 2026-12-06 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0222", "category": "fp_tanggal", "text": "rapat 2026-12-07 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0223", "category": "fp_tanggal", "text": "rapat 2026-12-08 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0224", "category": "fp_tanggal", "text": "rapat 2026-12-09 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0225", "category": "fp_tanggal", "text": "rapat 2026-12-10 pukul 10.30 WIB", "expected_entities": []}
+{"id": "adv-0226", "category": "fp_sku", "text": "SKU gudang A1000000 stok tersisa", "expected_entities": []}
+{"id": "adv-0227", "category": "fp_sku", "text": "SKU gudang A1000001 stok tersisa", "expected_entities": []}
+{"id": "adv-0228", "category": "fp_sku", "text": "SKU gudang A1000002 stok tersisa", "expected_entities": []}
+{"id": "adv-0229", "category": "fp_sku", "text": "SKU gudang A1000003 stok tersisa", "expected_entities": []}
+{"id": "adv-0230", "category": "fp_sku", "text": "SKU gudang A1000004 stok tersisa", "expected_entities": []}
+{"id": "adv-0231", "category": "fp_sku", "text": "SKU gudang A1000005 stok tersisa", "expected_entities": []}
+{"id": "adv-0232", "category": "fp_sku", "text": "SKU gudang A1000006 stok tersisa", "expected_entities": []}
+{"id": "adv-0233", "category": "fp_sku", "text": "SKU gudang A1000007 stok tersisa", "expected_entities": []}
+{"id": "adv-0234", "category": "fp_resi_awal_nol", "text": "resi 012345678901234 dalam transit", "expected_entities": []}
+{"id": "adv-0235", "category": "fp_resi_awal_nol", "text": "resi 012345678901235 dalam transit", "expected_entities": []}
+{"id": "adv-0236", "category": "fp_resi_awal_nol", "text": "resi 012345678901236 dalam transit", "expected_entities": []}
+{"id": "adv-0237", "category": "fp_resi_awal_nol", "text": "resi 012345678901237 dalam transit", "expected_entities": []}
+{"id": "adv-0238", "category": "fp_resi_awal_nol", "text": "resi 012345678901238 dalam transit", "expected_entities": []}
+{"id": "adv-0239", "category": "fp_resi_awal_nol", "text": "resi 012345678901239 dalam transit", "expected_entities": []}

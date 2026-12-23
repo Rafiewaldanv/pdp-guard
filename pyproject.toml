@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdp-guard"
+version = "1.0.0"
+description = "AI Privacy Gateway dan PII redaction proxy untuk mendukung kepatuhan UU PDP"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1.0",
+    "uvicorn>=0.30,<1.0",
+    "pydantic>=2.9,<3.0",
+    "httpx>=0.27,<1.0",
+    "PyYAML>=6.0,<7.0",
+    "google-re2>=1.1",
+    "cryptography>=43.0",
+    "SQLAlchemy[asyncio]>=2.0",
+    "asyncpg>=0.29",
+    "psycopg[binary]>=3.2",
+    "alembic>=1.13",
+    "redis>=5.0",
+    "argon2-cffi>=23.0",
+    "PyJWT[crypto]>=2.8",
+    "pyotp>=2.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+    "httpx2>=2.0",
+    "ruff>=0.6",
+    "mypy>=1.10",
+    "fakeredis>=2.20",
+    "pgserver>=0.1",
+    "hypothesis>=6.100",
+    "bandit>=1.7",
+    "pip-audit>=2.7",
+]
+ocr = [
+    "pytesseract>=0.3",
+    "Pillow>=10.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["apps*", "packages*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "TID251"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"re".msg = "Dilarang memakai modul re untuk pemindaian teks user. Gunakan google-re2 (anti-ReDoS)."
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = false
+
+# B105/B107 false positive: string "Bearer", nama entitas
+# SECRET_HIGH_ENT, dan default kosong webhook_secret bukan password.
+[tool.bandit]
+skips = ["B105", "B107"]

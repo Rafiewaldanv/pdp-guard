@@ -1,0 +1,12 @@
+# Dependensi pengembangan dan pengujian.
+-r requirements.txt
+pytest==9.2.0
+pytest-asyncio==1.5.0
+httpx2==2.18.1
+ruff==0.17.8
+mypy==2.5.0
+fakeredis==2.42.0
+pgserver==0.1.4
+hypothesis==6.177.3
+bandit==1.9.4
+pip-audit==2.10.1

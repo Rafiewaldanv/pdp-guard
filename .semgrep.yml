@@ -1,0 +1,31 @@
+rules:
+  - id: pdp-no-python-re
+    languages: [python]
+    severity: ERROR
+    message: Dilarang modul re untuk teks user, gunakan google-re2.
+    pattern: import re
+  - id: pdp-no-sql-fstring
+    languages: [python]
+    severity: ERROR
+    message: Dilarang interpolasi string ke SQL text().
+    patterns:
+      - pattern: text(f"...")
+  - id: pdp-no-eval
+    languages: [python]
+    severity: ERROR
+    message: Dilarang eval dan exec.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+  - id: pdp-no-shell-true
+    languages: [python]
+    severity: ERROR
+    message: Dilarang subprocess shell=True.
+    pattern: subprocess.$FUNC(..., shell=True, ...)
+  - id: pdp-no-hardcoded-secret-assignment
+    languages: [python]
+    severity: WARNING
+    message: Periksa assignment secret literal.
+    patterns:
+      - pattern-regex: '(?i)(api_key|password|secret)\s*=\s*"[^"]{16,}"'
+      - pattern-not-regex: '(?i)(api_key|password|secret)\s*=\s*"(ganti|contoh|uji|test)'

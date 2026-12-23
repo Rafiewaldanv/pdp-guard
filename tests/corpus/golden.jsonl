@@ -1,0 +1,570 @@
+{"id": "corpus-0000", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0001", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 9129051301848145, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0002", "category": "nik", "text": "Data karyawan baru: nama Budi Santoso, NIK 3344396503031529, domisili Yogyakarta.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0003", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 1246192403824845, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0004", "category": "email", "text": "Kirimkan salinan kontrak ke joko.s3@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0005", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaSaFzshSUc9RAynUPYv6mwn_jiuS0bpdNqc5 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0006", "category": "nik", "text": "Halo admin, NIK saya 9425061704942492 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0007", "category": "clean", "text": "Nomor resi pengiriman JNE2516089378 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0008", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 3349232292, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0009", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0010", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 8165240505710519, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0011", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 8124110510066608, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0012", "category": "email", "text": "Kirimkan salinan kontrak ke agus.pratama22@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0013", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111-1111-1111-1111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0014", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_C9M80C7KbQrdUpaosJHhVwX5WGaq9PbnWVc7 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0015", "category": "clean", "text": "Jumlah karyawan cabang Semarang bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0016", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 770412113218657 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0017", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: X8115760, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0018", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0812-5588-3387 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0019", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0020", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0021", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0002047519540 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0022", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 1328401710706536, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0023", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 3659196303052343 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0024", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0025", "category": "nik", "text": "Data karyawan baru: nama Budi Santoso, NIK 3667175508675162, domisili Palembang.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0026", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 3057296357 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0027", "category": "clean", "text": "Invoice INV/2026/027651 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0028", "category": "clean", "text": "Invoice INV/2026/059503 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0029", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 1366131106990243, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0030", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0031", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 5120081002632885, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0032", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62821-3024-6032 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0033", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0034", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011-1111-1111-1117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0035", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 5175052212045862 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0036", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 39.205.789.0-435.615 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0037", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 399279401682 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0038", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3107166810051480\", \"email\": \"budi.santoso127@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0039", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0002703269651 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0040", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0041", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0042", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"5113234211656688\", \"email\": \"budi.santoso117@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0043", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 3130400602027802 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0044", "category": "clean_trap", "text": "Checksum berkas rilis: 5bca9cd08e763a53592ee0bb2ed91c52f063a68c2518d9ffe05139e333b92e01 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0045", "category": "nik", "text": "Halo admin, NIK saya 3420390801035124 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0046", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 258120865042881 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0047", "category": "clean_trap", "text": "Checksum berkas rilis: f60442263999763ee6e8745a85a3e1243025472629c4195c40fa950a65feec51 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0048", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 52.413.043.0-876.816 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0049", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 081272400032 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0050", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0006368153680 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0051", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0852-5815-9168 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0052", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 868995834530858 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0053", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 180018112322418 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0054", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 70029896943, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0055", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9460235302092443\", \"email\": \"budi.santoso115@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0056", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62852-6056-1271 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0057", "category": "clean_trap", "text": "Nomor seri perangkat 5268467311910 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0058", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: I1053556, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0059", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Q2316729, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0060", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0008854618160 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0061", "category": "clean_trap", "text": "Kode batch produksi 9952772458689590 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0062", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62896-6309-1230 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0063", "category": "clean", "text": "SKU produk SKU-8841-2210-1157 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0064", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3606202404616933\", \"email\": \"agus.pratama114@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0065", "category": "nik", "text": "Data karyawan baru: nama Joko Susilo, NIK 9116386804976113, domisili Balikpapan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0066", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"5177111404786714\", \"email\": \"dewi.l110@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0067", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: R0167687Z, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0068", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0069", "category": "clean", "text": "Jumlah karyawan cabang Denpasar bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0070", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530 1113 3330 0000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0071", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 9172100911726713 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0072", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0073", "category": "clean_trap", "text": "Nomor seri perangkat 5747453408910 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0074", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIA417QADQ6BJLW70P1 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0075", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 6895157275 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0076", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Y8181469, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0077", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 3317221202091841, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0078", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k11@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0079", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: 2Qoa1pBXbA6hufWv4GquJCxoeKbmiePmZt8J untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0080", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500 0055 5555 5559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0081", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Z9899273, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0082", "category": "clean_trap", "text": "ID transaksi internal 33aee749-d184-4fdd-a98b-09a6fe9abc24 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0083", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 64.936.869.5-992.214 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0084", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: IwGBBcLvu6bGYPwnUL92dEerOEvC3TbkOWZY untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0085", "category": "clean_trap", "text": "Kode batch produksi 9912709787967860 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0086", "category": "clean_trap", "text": "Checksum berkas rilis: eb3bdb0c694e4c77b616cc82bc33dd1c72411c7699ca290abfa2cbcb98626533 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0087", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0143577583748669 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0088", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3658135505036118\", \"email\": \"sari.w123@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0089", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 823101887008149 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0090", "category": "bank_account", "text": "Mohon transfer ke rekening 6958036982 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0091", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 081188315445 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0092", "category": "clean_trap", "text": "ID transaksi internal de1b3ee4-b73b-45f3-af6a-f7b137abcf16 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0093", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0004872514250 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0094", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r25@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0095", "category": "email", "text": "Kirimkan salinan kontrak ke sari.w13@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0096", "category": "clean_trap", "text": "Kode batch produksi 9940316587243700 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0097", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 5127231303108263, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0098", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0099", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0980857796124981 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0100", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0002532084480 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0101", "category": "clean_trap", "text": "ID transaksi internal a08f54d3-54cb-4206-ab3f-9ed6bc6a46ce selesai diproses.", "expected_entities": []}
+{"id": "corpus-0102", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0813-2661-6926 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0103", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0002174795840 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0104", "category": "nik", "text": "Halo admin, NIK saya 8110031108990640 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0105", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0106", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0813-1881-4237 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0107", "category": "clean", "text": "Nomor resi pengiriman JNE0539108234 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0108", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"5141196307946363\", \"email\": \"andi.k101@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0109", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0811-0303-5502 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0110", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011 1111 1111 1117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0111", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 1156302703680715 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0112", "category": "nik", "text": "Halo admin, NIK saya 1356040311038939 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0113", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIARAF2B8QS5KSO8HHM untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0114", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62852-4556-7664 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0115", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0001903674070 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0116", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 9164280512065682, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0117", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0118", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0760166274111760 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0119", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0500574657179513 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0120", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0121", "category": "bank_account", "text": "Mohon transfer ke rekening 2844930398 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0122", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530111333300000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0123", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3666174812793153\", \"email\": \"sari.w103@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0124", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0001512681090 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0125", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"1213372704698322\", \"email\": \"rina.amelia126@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0126", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0127", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530 1113 3330 0000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0128", "category": "bank_account", "text": "Mohon transfer ke rekening 4509002073 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0129", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0105402534614403 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0130", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 1138050302692000, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0131", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3429231411034551\", \"email\": \"andi.k104@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0132", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0133", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0040434756010315 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0134", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIza38v46tH3RHuaxTeZT1M-lJi7blFUdoYRqSd untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0135", "category": "clean_trap", "text": "Kode batch produksi 9981978366537390 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0136", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 089672532463 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0137", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 6136312208778440 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0138", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9429251801871438\", \"email\": \"sari.w120@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0139", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k29@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0140", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0141", "category": "email", "text": "Kirimkan salinan kontrak ke rina.amelia17@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0142", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 16586544684, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0143", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0144", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 968145790611, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0145", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 3818414891, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0146", "category": "clean_trap", "text": "Kode batch produksi 9931941103680870 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0147", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 9115112108609205, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0148", "category": "clean_trap", "text": "Nomor seri perangkat 5653492211630 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0149", "category": "email", "text": "Kirimkan salinan kontrak ke joko.s23@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0150", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 736508607598 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0151", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0833835865439122 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0152", "category": "clean_trap", "text": "Nomor seri perangkat 5257208641080 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0153", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011111111111117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0154", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0000643381780 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0155", "category": "clean", "text": "Jumlah karyawan cabang Bandung bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0156", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 5135312504020898, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0157", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Palembang.", "expected_entities": []}
+{"id": "corpus-0158", "category": "clean_trap", "text": "ID transaksi internal b4c290be-d552-409f-a730-1a83a7b1720f selesai diproses.", "expected_entities": []}
+{"id": "corpus-0159", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0160", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 74.187.085.3-277.700 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0161", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-gD7OHVbiNsx19rR14mzN59NPwUmOa59v untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0162", "category": "clean_trap", "text": "Checksum berkas rilis: 60c1f4e49d6d9013e5c6978cd984c0057d0a659d0eaf4da36bbc1960c299c415 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0163", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"8104404907768579\", \"email\": \"rina.amelia119@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0164", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9478256008088523\", \"email\": \"fitri.r121@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0165", "category": "email", "text": "Kirimkan salinan kontrak ke dewi.l8@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0166", "category": "clean_trap", "text": "ID transaksi internal 09cb621b-99df-4910-aa21-19d681870f4a selesai diproses.", "expected_entities": []}
+{"id": "corpus-0167", "category": "bank_account", "text": "Mohon transfer ke rekening 5029275225 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0168", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Bandung.", "expected_entities": []}
+{"id": "corpus-0169", "category": "clean", "text": "Invoice INV/2026/543035 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0170", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 1125245405083864 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0171", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: B8425740L, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0172", "category": "clean_trap", "text": "Kode batch produksi 9981627252846470 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0173", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"1338336807097515\", \"email\": \"dewi.l125@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0174", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530-1113-3330-0000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0175", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: 5EDGkZYQWECEuzN2gt5nK7jsNWTg3Su8RS9c untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0176", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62811-6939-6822 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0177", "category": "clean_trap", "text": "ID transaksi internal 6ce88038-9840-4acc-a7fc-dac85eedcdf1 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0178", "category": "bank_account", "text": "Mohon transfer ke rekening 528893208064 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0179", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0857-0603-8794 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0180", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 4410573250 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0181", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0820271442411623 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0182", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0183", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0184", "category": "bank_account", "text": "Mohon transfer ke rekening 936365812657 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0185", "category": "clean", "text": "Nomor resi pengiriman JNE2517929987 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0186", "category": "bank_account", "text": "Mohon transfer ke rekening 73113927101 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0187", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 3171355605022899 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0188", "category": "clean_trap", "text": "Nomor seri perangkat 5084279066480 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0189", "category": "email", "text": "Kirimkan salinan kontrak ke sari.w12@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0190", "category": "clean_trap", "text": "ID transaksi internal dfeb6ae5-7d64-4d3a-adfd-d0a05cf22bbc selesai diproses.", "expected_entities": []}
+{"id": "corpus-0191", "category": "clean", "text": "SKU produk SKU-8841-2210-1211 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0192", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0193", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 085241603921 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0194", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0009962085290 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0195", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: A0600052A, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0196", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0763132343444006 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0197", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Balikpapan.", "expected_entities": []}
+{"id": "corpus-0198", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0661933005216483 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0199", "category": "nik", "text": "Halo admin, NIK saya 9423290810022460 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0200", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 3110025901921797 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0201", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaFIHF8xeAFrw8VthuvNRl8pDmkKIWltayQtK untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0202", "category": "clean_trap", "text": "Checksum berkas rilis: 80a562ee9b5380febfce5c0c2e36786f6d0fbbeb73c67a2b368910a70de027f6 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0203", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"6106120906003663\", \"email\": \"rina.amelia106@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0204", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0205", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-z3OytqYQX70o029FJhz3uRtE3bCOVZaL untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0206", "category": "email", "text": "Kirimkan salinan kontrak ke joko.s38@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0207", "category": "nik", "text": "Halo admin, NIK saya 1371012610079319 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0208", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0006124378181 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0209", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62857-9202-1952 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0210", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: O0060593, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0211", "category": "nik", "text": "Data karyawan baru: nama Andi Kurniawan, NIK 6122066707067932, domisili Medan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0212", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0213", "category": "clean_trap", "text": "Kode batch produksi 9988951008133690 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0214", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: O4013441Z, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0215", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 26.518.029.2-178.313 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0216", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0003050451250 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0217", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: F3640810, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0218", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0219", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0220", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0221", "category": "clean_trap", "text": "Kode batch produksi 9917902276919730 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0222", "category": "nik", "text": "Halo admin, NIK saya 6111171609779921 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0223", "category": "clean", "text": "Jumlah karyawan cabang Jakarta bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0224", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 45391706525, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0225", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"1116111701100238\", \"email\": \"dewi.l112@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0226", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: T4568836, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0227", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 919613111415253 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0228", "category": "bank_account", "text": "Mohon transfer ke rekening 6416160213 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0229", "category": "bank_account", "text": "Mohon transfer ke rekening 790930760471 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0230", "category": "clean_trap", "text": "Kode batch produksi 9935409800884140 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0231", "category": "nik", "text": "Data karyawan baru: nama Agus Pratama, NIK 1222014212084925, domisili Denpasar.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0232", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0852-3873-4160 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0233", "category": "clean_trap", "text": "Kode batch produksi 9921951359483500 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0234", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: C8686996O, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0235", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0236", "category": "nik", "text": "Halo admin, NIK saya 1257090812041045 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0237", "category": "clean_trap", "text": "Checksum berkas rilis: 1883673600a973ee89031c1c91fafe9cae77527ea540657c1f6ea94929d1b903 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0238", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 8137360909061085, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0239", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 3302034104021634 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0240", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 86.026.847.1-426.574 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0241", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0242", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 3401754208 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0243", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: N2700895A, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0244", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_uaM2D66QuNt5I4qg6wzlHBaHf43PC3a6qYUh untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0245", "category": "clean_trap", "text": "Nomor seri perangkat 5862638968390 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0246", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: zYC2uoozO71GJ9jyYjQSkFa0bJLkbEnR0Jey untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0247", "category": "email", "text": "Kirimkan salinan kontrak ke agus.pratama10@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0248", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-aKfx1hhF8PHitupr9dKro0DC3dWS5LKR untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0249", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011111111111117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0250", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0251", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0252", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 5574895248 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0253", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 2738220410 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0254", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_uPaqcngICWcwqDYWfFXUtGXUP7DHWB2Aj6T5 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0255", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0000436697600 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0256", "category": "clean_trap", "text": "Kode batch produksi 9941457559864910 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0257", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0857-7830-2537 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0258", "category": "clean_trap", "text": "Kode batch produksi 9935622823509840 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0259", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 925870166651 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0260", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0813-3231-7916 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0261", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: T7260164U, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0262", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3430226606039124\", \"email\": \"fitri.r113@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0263", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0264", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 173849966097, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0265", "category": "clean_trap", "text": "Nomor seri perangkat 5308655395910 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0266", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: P8129371D, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0267", "category": "clean_trap", "text": "Nomor seri perangkat 5268294579740 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0268", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaEpy_3PQaUAYNn94Jr0Zyw8IrPCN74igGX2f untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0269", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 3330102808774441 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0270", "category": "clean_trap", "text": "ID transaksi internal 2333e4f6-6fac-48ae-a745-6ab5fe887c3d selesai diproses.", "expected_entities": []}
+{"id": "corpus-0271", "category": "email", "text": "Kirimkan salinan kontrak ke dewi.l30@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0272", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0006232163560 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0273", "category": "clean_trap", "text": "Kode batch produksi 9977584150612061 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0274", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 30.115.500.9-111.568 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0275", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k1@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0276", "category": "nik", "text": "Data karyawan baru: nama Budi Santoso, NIK 3321175408097376, domisili Yogyakarta.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0277", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 9471064511033118 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0278", "category": "clean", "text": "Jumlah karyawan cabang Makassar bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0279", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0001425578010 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0280", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0821-3936-6361 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0281", "category": "clean_trap", "text": "Nomor seri perangkat 5774140889570 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0282", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 5163160611030262 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0283", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIAW68AJTOTFERP606I untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0284", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-R3tDY2if5WlopvN0dJXd9lkg9eR3pWX4 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0285", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_30gwTec5MRiASuUmK6VJJLHYC9NCjcr3Xw1A untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0286", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0287", "category": "clean_trap", "text": "Checksum berkas rilis: d0ac629a111ebd47f22dda15919e503048383b66d56db95f8545b72460824ac0 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0288", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r7@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0289", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0290", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 081274137902 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0291", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0292", "category": "clean_trap", "text": "Kode batch produksi 9937905362390830 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0293", "category": "clean_trap", "text": "Nomor seri perangkat 5964103940870 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0294", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 505083027640414 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0295", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3118170210050381\", \"email\": \"budi.santoso128@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0296", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0297", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011 1111 1111 1117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0298", "category": "clean_trap", "text": "Kode batch produksi 9912052045214950 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0299", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0300", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: H8739540R, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0301", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: L7749136C, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0302", "category": "nik", "text": "Halo admin, NIK saya 1335212405787546 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0303", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 3604080212048165, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0304", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"6443232206050163\", \"email\": \"andi.k122@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0305", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62821-6731-5838 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0306", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0307", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0729152301095651 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0308", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0469257842288341 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0309", "category": "clean_trap", "text": "ID transaksi internal 17954645-d80c-4e4f-a6a3-1d4659880bd3 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0310", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Y9316266Y, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0311", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62811-9854-9718 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0312", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0313", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 6421400104835012 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0314", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0315", "category": "email", "text": "Kirimkan salinan kontrak ke rina.amelia27@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0316", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0317", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 45.010.492.7-226.743 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0318", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIAJP858H338461OX19 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0319", "category": "clean_trap", "text": "Nomor seri perangkat 5559537135750 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0320", "category": "clean_trap", "text": "Nomor seri perangkat 5301086808180 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0321", "category": "clean_trap", "text": "ID transaksi internal e4589572-9c3d-457e-aac5-ab58dd1de3c5 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0322", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9415320302670148\", \"email\": \"budi.santoso108@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0323", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 5168161602043694 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0324", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0811-0722-9604 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0325", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0682402472599727 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0326", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 53.019.289.1-034.296 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0327", "category": "nik", "text": "Data karyawan baru: nama Fitri Rahmawati, NIK 9456216103060092, domisili Denpasar.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0328", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0329", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0330", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3360344504060254\", \"email\": \"agus.pratama129@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0331", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: J4551067, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0332", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0687116960787315 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0333", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 67.463.673.0-558.973 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0334", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 5158106812040900 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0335", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k18@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0336", "category": "clean", "text": "Invoice INV/2026/798788 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0337", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 7355202409043696 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0338", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIAP7DRCFK006FU1TR4 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0339", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500 0055 5555 5559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0340", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 6141094202913248 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0341", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0342", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 6011-1111-1111-1117 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0343", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0008036388001 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0344", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: kOr1xwXYphTn5jWDZNl3wzowtPmHuASz9zQe untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0345", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 8169361709836435, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0346", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r31@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0347", "category": "email", "text": "Kirimkan salinan kontrak ke joko.s20@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0348", "category": "email", "text": "Kirimkan salinan kontrak ke sari.w26@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0349", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Q1069586, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0350", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaLYXFbc3CAGCYDuN-kjVDSLG_fteHLXwqjK9 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0351", "category": "clean_trap", "text": "Checksum berkas rilis: 6fa206507b1435fa34eefee487df6f516524af6b5282c81f701a75ee8b134251 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0352", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111 1111 1111 1111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0353", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: F1401939M, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0354", "category": "nik", "text": "Halo admin, NIK saya 3402280311730137 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0355", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111-1111-1111-1111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0356", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 3566030407004098 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0357", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0009864396250 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0358", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 251220650287 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0359", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 812178805632205 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0360", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500-0055-5555-5559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0361", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzawn_8N3OqZ19egGvPgMflsFwu1P3DOsYI_FL untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0362", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: K9279170, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0363", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3451281507046505\", \"email\": \"agus.pratama118@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0364", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62878-6159-5212 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0365", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"7329355202826039\", \"email\": \"rina.amelia111@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0366", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3377292209077253\", \"email\": \"agus.pratama124@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0367", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r5@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0368", "category": "clean_trap", "text": "Kode batch produksi 9963492187250540 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0369", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"3161405205636437\", \"email\": \"dewi.l107@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0370", "category": "email", "text": "Kirimkan salinan kontrak ke budi.santoso37@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0371", "category": "clean_trap", "text": "Kode batch produksi 9979735915243720 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0372", "category": "clean_trap", "text": "Checksum berkas rilis: 6bcb0c93b95575d28d444aac0bc67ba1515db7ccc32b088cf45375aeb666ae9e untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0373", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 3265290112085526 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0374", "category": "clean", "text": "SKU produk SKU-8841-2210-3758 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0375", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 2681273674, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0376", "category": "bank_account", "text": "Mohon transfer ke rekening 9904851512 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0377", "category": "clean", "text": "SKU produk SKU-8841-2210-9308 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0378", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 53.333.382.3-866.215 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0379", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0380", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 085721349769 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0381", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0382", "category": "clean", "text": "Target penjualan kuartal ini naik 12 persen dibanding kuartal lalu.", "expected_entities": []}
+{"id": "corpus-0383", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0857-6531-4393 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0384", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0008128221650 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0385", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r9@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0386", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: K4415308, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0387", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r36@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0388", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111111111111111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0389", "category": "nik", "text": "Data karyawan baru: nama Joko Susilo, NIK 8143026606758745, domisili Balikpapan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0390", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 6113015909770920 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0391", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 44490712928 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0392", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0378439839653668 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0393", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0394", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 72.608.987.3-009.631 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0395", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0852-6805-6899 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0396", "category": "clean", "text": "Invoice INV/2026/905519 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0397", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaOfSG7a_CTO1USNFBsitcrbVuAdey3tAhYA3 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0398", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_ZrWh9zJaKAh9xbfLgFYOnXERLEkAaaflUWn9 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0399", "category": "clean_trap", "text": "Checksum berkas rilis: 76f4c5f4665a54333667d7f1a84e72057e37416a45f1a0ed8b6ad8831e6775f9 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0400", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 1219725076 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0401", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r2@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0402", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 6108101612604927 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0403", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500005555555559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0404", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 307616133940661 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0405", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 40.455.758.1-801.159 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0406", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Denpasar.", "expected_entities": []}
+{"id": "corpus-0407", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_uAWeUAV3V0PkiiPYuAGDeqSyoPsDu8ijo2P9 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0408", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0488437449927767 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0409", "category": "clean", "text": "Nomor resi pengiriman JNE8696206526 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0410", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 3154181204966578, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0411", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0412", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530111333300000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0413", "category": "clean", "text": "Jadwal pengiriman armada berangkat pukul 06.30 dari depo utama.", "expected_entities": []}
+{"id": "corpus-0414", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: HCVsIujGY4yUPWiFadrTwiKO49EzGJe9qSnJ untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0415", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 80.925.312.1-400.160 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0416", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0005369064060 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0417", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-q2ZI36FfwT9nTOSFZxLYbt2ydrwhTEnJ untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0418", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 087886041746 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0419", "category": "nik", "text": "Halo admin, NIK saya 9455151304069293 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0420", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-i68kY89IojjZJLlzhMWnqpLRbVhPK8EJ untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0421", "category": "nik", "text": "Halo admin, NIK saya 3437182407092220 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0422", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0423", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0002183884930 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0424", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0425", "category": "nik", "text": "Data karyawan baru: nama Sari Wulandari, NIK 3627334603855488, domisili Bandung.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0426", "category": "nik", "text": "Halo admin, NIK saya 9419181605794662 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0427", "category": "nik", "text": "Data karyawan baru: nama Budi Santoso, NIK 3266155301048351, domisili Jakarta.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0428", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 3530-1113-3330-0000 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0429", "category": "clean_trap", "text": "Nomor seri perangkat 5499023869200 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0430", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: C0167791, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0431", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Medan.", "expected_entities": []}
+{"id": "corpus-0432", "category": "clean_trap", "text": "Kode batch produksi 9978266215342380 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0433", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: WNvprmKSxnqabm1bqUWO647jPcOQN1TKdOai untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0434", "category": "email", "text": "Kirimkan salinan kontrak ke rina.amelia15@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0435", "category": "nik", "text": "Data karyawan baru: nama Andi Kurniawan, NIK 3578256102948434, domisili Denpasar.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0436", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0437", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9408256611770920\", \"email\": \"sari.w109@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0438", "category": "clean_trap", "text": "Kode batch produksi 9936448311835670 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0439", "category": "clean_trap", "text": "Kode batch produksi 9980279730696830 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0440", "category": "clean", "text": "Dokumen perjanjian kerja sama ditandatangani kedua pihak di Semarang.", "expected_entities": []}
+{"id": "corpus-0441", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0442", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0443", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: C4897748, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0444", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0005419390620 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0445", "category": "clean_trap", "text": "Kode batch produksi 9923106334156680 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0446", "category": "clean_trap", "text": "Nomor seri perangkat 5357596463500 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0447", "category": "clean", "text": "Kode gudang C1234567A untuk rak penyimpanan suku cadang wilayah timur.", "expected_entities": []}
+{"id": "corpus-0448", "category": "email", "text": "Kirimkan salinan kontrak ke agus.pratama14@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0449", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0450", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 1275195910045594 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0451", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 9477300412920379 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0452", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIADRM9SRELK9ZQJMYF untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0453", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-pUmVtJiiVbdGLkbJN6CAwl2EruwlZmgP untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0454", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 3556222502857979, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0455", "category": "nik", "text": "Data karyawan baru: nama Agus Pratama, NIK 3163124406655916, domisili Medan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0456", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0857-5015-1689 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0457", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 6463095708067626 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0458", "category": "clean_trap", "text": "Kode batch produksi 9902652367357110 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0459", "category": "email", "text": "Kirimkan salinan kontrak ke agus.pratama6@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0460", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"6427062706600194\", \"email\": \"joko.s102@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0461", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"8126211608026944\", \"email\": \"dewi.l100@perusahaan.example\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0462", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 6175125806992045 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0463", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0464", "category": "email", "text": "Kirimkan salinan kontrak ke sari.w16@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0465", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k19@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0466", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: F8365773, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0467", "category": "clean_trap", "text": "Checksum berkas rilis: e9f6b0a30303d5869002a86bc007de1c7fc7f0cf111404049387fe4d4d04f994 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0468", "category": "clean", "text": "Nomor antrian layanan pelanggan hari ini mencapai 000123.", "expected_entities": []}
+{"id": "corpus-0469", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62857-7411-1169 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0470", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 8102082412858402, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0471", "category": "clean_trap", "text": "Nomor seri perangkat 5978013226890 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0472", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 7041161372, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0473", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 580532030773, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0474", "category": "clean", "text": "Suhu ruangan server tercatat 21 derajat dan kelembapan normal.", "expected_entities": []}
+{"id": "corpus-0475", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 78.950.162.0-842.296 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0476", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0009096050950 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0477", "category": "nik", "text": "Sesuai KTP terlampir, nomor induk kependudukan 3550171904812176 untuk verifikasi.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0478", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 085253900131 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0479", "category": "clean", "text": "SKU produk SKU-8841-2210-8491 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0480", "category": "nik", "text": "Halo admin, NIK saya 3149242809984459 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0481", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0189040420146743 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0482", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0483", "category": "bank_account", "text": "Mohon transfer ke rekening 6422223586 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0484", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0000057155540 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0485", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 082116994279 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0486", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: Y1432048L, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0487", "category": "email", "text": "Kirimkan salinan kontrak ke joko.s0@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0488", "category": "clean", "text": "Rapat koordinasi tim operasional dijadwalkan ulang ke hari Kamis pagi.", "expected_entities": []}
+{"id": "corpus-0489", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 081145907336 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0490", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0003034288380 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0491", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0007653770890 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0492", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0813-9642-5799 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0493", "category": "clean", "text": "SKU produk SKU-8841-2210-0338 stoknya tersisa dua belas unit.", "expected_entities": []}
+{"id": "corpus-0494", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 9160266503987403 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0495", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: F6787612L, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0496", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0005408329880 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0497", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: 543BLaeGzls8hmf9HvifRR1pZv9y15n19SGo untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0498", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0209719617205626 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0499", "category": "clean", "text": "Harga satuan produk naik menjadi Rp1.250.000 per karton mulai bulan depan.", "expected_entities": []}
+{"id": "corpus-0500", "category": "email", "text": "Kirimkan salinan kontrak ke sari.w33@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0501", "category": "npwp15", "text": "NPWP lama pada dokumen arsip: 773659395254547 sebelum pemadanan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0502", "category": "email", "text": "Kirimkan salinan kontrak ke fitri.r34@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0503", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0878-1802-2282 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0504", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 085739137441 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0505", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 81.434.028.3-108.975 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0506", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0005772592680 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0507", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"9175040910811406\", \"email\": \"budi.santoso116@contoh.co.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0508", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0509", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0510", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: sk-ihUxw5a5c0DI69QyX4GV4fhnvJENAaTT untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0511", "category": "nik", "text": "Halo admin, NIK saya 8102280511804028 mohon dibantu cek status pengajuan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0512", "category": "clean", "text": "Versi aplikasi kasir 4.12.7 sudah dirilis ke seluruh cabang.", "expected_entities": []}
+{"id": "corpus-0513", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 88.968.767.0-072.335 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0514", "category": "clean", "text": "Kebijakan cuti tahunan diperbarui dan diumumkan melalui papan informasi.", "expected_entities": []}
+{"id": "corpus-0515", "category": "clean_trap", "text": "Kode batch produksi 9903970241999410 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0516", "category": "clean_trap", "text": "ID transaksi internal 187c82ab-c884-4d2a-a6f7-7d73e63c5037 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0517", "category": "bank_account", "text": "Mohon transfer ke rekening 281283375859 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0518", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k28@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0519", "category": "email", "text": "Kirimkan salinan kontrak ke agus.pratama32@contoh.co.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0520", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0006970480410 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0521", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500-0055-5555-5559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0522", "category": "nik", "text": "Data karyawan baru: nama Dewi Lestari, NIK 9156215604103350, domisili Surabaya.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0523", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AIzaINaejrg031fggOF-VR4a5w4tShm5VZjqOds untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0524", "category": "clean_trap", "text": "ID transaksi internal 040270cf-60a3-4b6d-ab53-477883b63606 selesai diproses.", "expected_entities": []}
+{"id": "corpus-0525", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 0878-2250-7064 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0526", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 160165271856, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0527", "category": "clean", "text": "Laporan bulanan tersedia di https://contoh.internal/laporan/bulanan-2026", "expected_entities": []}
+{"id": "corpus-0528", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 638356814986, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0529", "category": "nik", "text": "Data karyawan baru: nama Joko Susilo, NIK 1174396706016182, domisili Denpasar.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0530", "category": "clean", "text": "Invoice INV/2026/278632 jatuh tempo pada akhir bulan ini.", "expected_entities": []}
+{"id": "corpus-0531", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 8157215404771262 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0532", "category": "tool_calls", "text": "{\"tool\": \"perbarui_pelanggan\", \"arguments\": {\"nik\": \"6126234207108763\", \"email\": \"sari.w105@mail.example.id\"}}", "expected_entities": ["ID_NIK", "EMAIL"]}
+{"id": "corpus-0533", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 59.615.609.0-370.751 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0534", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 5500005555555559 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0535", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIA34B1YDKRZDTUDHO6 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0536", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0178598880313330 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0537", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 58.669.231.2-101.404 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0538", "category": "passport", "text": "Nomor paspor peserta perjalanan dinas: C2645754O, berlaku sampai tahun depan.", "expected_entities": ["ID_PASSPORT"]}
+{"id": "corpus-0539", "category": "clean", "text": "Nomor resi pengiriman JNE8573866258 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0540", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0541", "category": "bank_account", "text": "Mohon transfer ke rekening 393121718688 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0542", "category": "nik", "text": "Data karyawan baru: nama Joko Susilo, NIK 3326225704092290, domisili Balikpapan.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0543", "category": "bank_account", "text": "Mohon transfer ke rekening 918927414470 atas nama bendahara operasional.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0544", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k39@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0545", "category": "clean", "text": "Jumlah karyawan cabang Surabaya bertambah menjadi 148 orang tahun ini.", "expected_entities": []}
+{"id": "corpus-0546", "category": "npwp15", "text": "NPWP pada faktur lama tertulis 98.543.634.3-052.136 atas nama perusahaan.", "expected_entities": ["ID_NPWP_15"]}
+{"id": "corpus-0547", "category": "email", "text": "Kirimkan salinan kontrak ke budi.santoso35@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0548", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_O86y4gIvP1sQmzTReleYIWI1Csz98YideTfW untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0549", "category": "clean_trap", "text": "Nomor seri perangkat 5054510078600 tercatat di inventaris.", "expected_entities": []}
+{"id": "corpus-0550", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: AKIAE5XMV4ZD0H5V92E5 untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0551", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k24@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0552", "category": "clean_trap", "text": "Kode batch produksi 9922478297080270 untuk penelusuran mutu.", "expected_entities": []}
+{"id": "corpus-0553", "category": "npwp16", "text": "NPWP perusahaan format 16 digit kami 0422977303461173 untuk e-Faktur bulan ini.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0554", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 378282246310005 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0555", "category": "nik", "text": "Tolong update data pelanggan dengan NIK 3449195802037805 di sistem CRM.", "expected_entities": ["ID_NIK"]}
+{"id": "corpus-0556", "category": "clean_trap", "text": "Checksum berkas rilis: fb320fccf95eac8952062d198e922aed2b2532426cb692aa145f495368473908 untuk verifikasi.", "expected_entities": []}
+{"id": "corpus-0557", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111111111111111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0558", "category": "bank_account", "text": "Rekening penerima gaji bulan ini 693278450273, mohon diverifikasi ulang.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0559", "category": "clean", "text": "Pelatihan keselamatan kerja diikuti 45 peserta dari tiga divisi.", "expected_entities": []}
+{"id": "corpus-0560", "category": "npwp16", "text": "NPWP CoreTax saya sudah dipadankan menjadi 3267080911993797, mohon dicek di e-Bupot.", "expected_entities": ["ID_NPWP_16"]}
+{"id": "corpus-0561", "category": "clean", "text": "Nomor resi pengiriman JNE2899403567 sudah dapat dilacak di aplikasi kurir.", "expected_entities": []}
+{"id": "corpus-0562", "category": "bank_account", "text": "No. rek tujuan pengembalian dana: 7449615856 bank daerah setempat.", "expected_entities": ["ID_BANK_ACCOUNT"]}
+{"id": "corpus-0563", "category": "bpjs", "text": "Nomor peserta BPJS Kesehatan karyawan: 0006950116570 untuk klaim rawat jalan.", "expected_entities": ["ID_BPJS_CONTEXT"]}
+{"id": "corpus-0564", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k21@perusahaan.example sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0565", "category": "email", "text": "Kirimkan salinan kontrak ke andi.k4@mail.example.id sebelum rapat besok.", "expected_entities": ["EMAIL"]}
+{"id": "corpus-0566", "category": "secret", "text": "Jangan dibagikan, kunci akses internal: ghp_L1Q7yijiInET5o3k2Du5mLJE8463edZLHVXE untuk layanan pengujian.", "expected_entities": ["SECRET_HIGH_ENT"]}
+{"id": "corpus-0567", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor 082109894955 pada jam kerja.", "expected_entities": ["PHONE_ID"]}
+{"id": "corpus-0568", "category": "credit_card", "text": "Pelanggan menyebut nomor kartu kredit 4111 1111 1111 1111 saat komplain tagihan.", "expected_entities": ["CREDIT_CARD"]}
+{"id": "corpus-0569", "category": "phone", "text": "Pelanggan dapat dihubungi di nomor +62811-3740-3232 pada jam kerja.", "expected_entities": ["PHONE_ID"]}

@@ -1,0 +1,127 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Pytest, ruff, mypy (PostgreSQL 16 + Redis asli)
+    runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_DB: pdp_guard
+          POSTGRES_USER: pdp_guard
+          POSTGRES_PASSWORD: ci-only-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U pdp_guard -d pdp_guard"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s --health-timeout 3s --health-retries 10
+    env:
+      PDP_MIGRATION_DATABASE_URL: postgresql+psycopg://pdp_guard:ci-only-password@127.0.0.1:5432/pdp_guard
+      DATABASE_URL: postgresql+asyncpg://pdp_guard:ci-only-password@127.0.0.1:5432/pdp_guard
+      REDIS_URL: redis://127.0.0.1:6379/0
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.4.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install dependensi terpin
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-dev.txt
+      - name: Ruff
+        run: ruff check .
+      - name: Mypy
+        run: mypy apps packages scripts
+      - name: Migrasi Alembic ke PostgreSQL service
+        run: alembic upgrade head
+      - name: Redis asli merespons ping
+        run: |
+          python -c "import redis; assert redis.Redis.from_url('redis://127.0.0.1:6379/0').ping()"
+      - name: Pytest unit, security, streaming, integration
+        run: pytest tests/unit tests/security tests/streaming tests/integration -q
+
+  security:
+    name: Bandit, Semgrep lokal, pip-audit, gitleaks
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5.4.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install alat audit terpin
+        run: pip install -r requirements-dev.txt "semgrep==1.190.0"
+      - name: Bandit
+        run: bandit -q -r apps packages scripts -c pyproject.toml
+      - name: Semgrep rule lokal tanpa telemetri
+        run: semgrep --metrics=off --config .semgrep.yml apps packages scripts
+      - name: pip-audit
+        run: pip-audit -r requirements.txt
+      - name: Gitleaks
+        uses: gitleaks/gitleaks-action@v2.3.9
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  infra:
+    name: Docker, Trivy, nginx, Helm, Terraform
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Docker build image gateway
+        run: docker build -f deploy/docker/Dockerfile -t pdp-guard:ci .
+      - name: Trivy scan image
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: pdp-guard:ci
+          format: table
+          exit-code: "1"
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+      - name: Validasi konfigurasi nginx
+        run: |
+          docker run --rm \
+            -v "$PWD/deploy/nginx/nginx.conf:/etc/nginx/nginx.conf:ro" \
+            nginx:1.27-alpine nginx -t
+      - uses: azure/setup-helm@v4.3.0
+        with:
+          version: v3.16.3
+      - name: Helm lint dan render
+        run: |
+          helm lint deploy/helm/pdp-guard
+          helm template pdp-guard deploy/helm/pdp-guard > /tmp/rendered.yaml
+          grep -q "readOnlyRootFilesystem: true" /tmp/rendered.yaml
+          grep -q "runAsNonRoot: true" /tmp/rendered.yaml
+      - uses: hashicorp/setup-terraform@v3.1.2
+        with:
+          terraform_version: 1.9.8
+          terraform_wrapper: false
+      - name: Terraform fmt dan validate
+        working-directory: deploy/terraform
+        run: |
+          terraform fmt -check
+          terraform init -backend=false
+          terraform validate

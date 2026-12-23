@@ -1,0 +1,164 @@
+# Nilai default chart PDP-Guard.
+# Secret asli TIDAK boleh ditulis di file ini dan tidak boleh masuk git.
+# Buat Secret lewat secret manager operator, lalu isi secret.existingSecret.
+
+replicaCount: 2
+
+# Graceful shutdown: preStop memberi waktu endpoint keluar dari
+# rotasi dan stream SSE yang sedang jalan selesai atau terputus
+# terkendali sebelum SIGTERM. Sesuaikan dengan timeout SSE operator.
+lifecycle:
+  terminationGracePeriodSeconds: 45
+  preStopSleepSeconds: 10
+
+image:
+  repository: pdp-guard
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+  pullSecrets: []
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  name: ""
+  annotations: {}
+
+podAnnotations: {}
+podLabels: {}
+
+# Konfigurasi non-secret yang masuk ConfigMap.
+config:
+  PDP_ENV: production
+  PDP_POLICY_PATH: /app/packages/policies/id-standard-v1.yaml
+  PDP_API_KEY_PREFIX: ""
+  PDP_TENANT_ID: ""
+  PDP_UPSTREAM_BASE_URL: https://api.openai.com/v1
+  PDP_PROVIDER_ID: openai_api
+  PDP_UPSTREAM_ZDR_VERIFIED: "false"
+  PDP_UPSTREAM_ALLOWLIST_EXTRA: ""
+  PDP_ALLOW_HTTP_UPSTREAM: "false"
+  PDP_ALLOW_LOOPBACK_UPSTREAM_DEMO: "false"
+  PDP_MAX_REQUEST_BYTES: "1048576"
+  PDP_RATE_LIMIT_RPM: "600"
+  PDP_CORS_ORIGINS: ""
+  PDP_TOKENIZE_VAULT_REQUIRED: "false"
+
+# Secret yang dibaca gateway lewat envFrom.
+# Kunci yang diharapkan di Secret operator:
+#   PDP_API_KEY_HASH, PDP_API_KEY_PEPPER, PDP_UPSTREAM_API_KEY,
+#   PDP_AUDIT_SIGNING_KEY, DATABASE_URL, REDIS_URL
+# DATABASE_URL dan REDIS_URL hanya wajib bila layanan eksternal di bawah aktif
+# dan versi gateway yang dipasang sudah memakainya. Verifikasi versi image.
+secret:
+  # Nama Secret yang sudah dibuat operator. Ini jalur yang disarankan.
+  existingSecret: ""
+  # Contoh Secret hanya untuk melihat bentuk kunci. Default mati.
+  # Jangan aktifkan di produksi dan jangan isi nilai asli di values.
+  createExample: false
+  exampleName: ""
+
+# PostgreSQL eksternal, misalnya layanan managed di region Indonesia
+# atau database BYOC di jaringan operator. Chart ini tidak memasang
+# PostgreSQL di dalam cluster. Koneksi memakai DATABASE_URL dari Secret,
+# jadi kata sandi tidak pernah muncul di ConfigMap atau values.
+externalPostgres:
+  enabled: false
+  host: ""
+  port: 5432
+  database: pdp_guard
+  sslMode: require
+
+# Redis eksternal untuk vault tokenisasi dan rate limit terdistribusi
+# pada versi gateway yang mendukungnya. Koneksi memakai REDIS_URL
+# dari Secret, termasuk kata sandi dan TLS bila memakai skema rediss.
+externalRedis:
+  enabled: false
+  host: ""
+  port: 6379
+  tls: true
+
+service:
+  type: ClusterIP
+  port: 8000
+  annotations: {}
+
+ingress:
+  enabled: false
+  className: ""
+  annotations:
+    nginx.ingress.kubernetes.io/proxy-body-size: 1m
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "300"
+  hosts:
+    - host: gateway.contoh.internal
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: pdp-guard-tls
+      hosts:
+        - gateway.contoh.internal
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 256Mi
+  limits:
+    cpu: "1"
+    memory: 512Mi
+
+autoscaling:
+  enabled: false
+  minReplicas: 2
+  maxReplicas: 10
+  targetCPUUtilizationPercentage: 70
+  targetMemoryUtilizationPercentage: 80
+
+networkPolicy:
+  enabled: true
+  # Namespace ingress controller yang boleh menghubungi gateway.
+  # Kosong berarti semua namespace di cluster boleh, sesuaikan di produksi.
+  ingressFromNamespaces: []
+  # CIDR tambahan untuk egress, misalnya rentang IP PostgreSQL atau
+  # Redis eksternal dan proxy egress operator. Port diatur di bawah.
+  egressCIDRs: []
+  egressPorts:
+    - 443
+    - 5432
+    - 6379
+
+securityContext:
+  runAsNonRoot: true
+  runAsUser: 10001
+  runAsGroup: 10001
+  fsGroup: 10001
+  seccompProfile:
+    type: RuntimeDefault
+
+containerSecurityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  runAsNonRoot: true
+  runAsUser: 10001
+  runAsGroup: 10001
+  capabilities:
+    drop:
+      - ALL
+
+probes:
+  liveness:
+    initialDelaySeconds: 10
+    periodSeconds: 15
+    timeoutSeconds: 3
+    failureThreshold: 3
+  readiness:
+    initialDelaySeconds: 5
+    periodSeconds: 10
+    timeoutSeconds: 3
+    failureThreshold: 3
+
+nodeSelector: {}
+tolerations: []
+affinity: {}

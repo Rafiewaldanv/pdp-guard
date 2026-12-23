@@ -1,0 +1,17 @@
+# Dependensi runtime terpin persis versi teruji. Sinkron dengan
+# dependencies pada pyproject.toml. Perbarui keduanya bersamaan.
+fastapi==0.168.4
+uvicorn==0.58.0
+pydantic==2.14.4
+httpx==0.29.0
+PyYAML==6.0.5
+google-re2==1.1.20261208
+cryptography==51.0.1
+SQLAlchemy[asyncio]==2.1.10
+asyncpg==0.32.0
+psycopg[binary]==3.3.10
+alembic==1.20.1
+redis==8.2.1
+argon2-cffi==25.1.0
+PyJWT[crypto]==2.15.1
+pyotp==2.12.5

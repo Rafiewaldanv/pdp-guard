@@ -1,0 +1,191 @@
+# Stack penuh PDP-Guard: gateway, PostgreSQL, dan Redis.
+#
+# Jalankan dari direktori deploy/docker agar interpolasi Compose membaca
+# file .env yang sama dengan yang diteruskan ke gateway:
+#
+#   docker compose --env-file ../../.env up --build -d
+#
+# Perintah itu menjalankan ketiga layanan. PostgreSQL dan Redis hanya
+# berada di jaringan internal backend dan tidak menerbitkan port ke host.
+# Gateway menerbitkan port hanya ke 127.0.0.1:8000 untuk reverse proxy
+# operator, misalnya nginx di deploy/nginx/nginx.conf.
+#
+# Demo gateway saja tanpa PostgreSQL dan Redis memakai profil demo dan
+# harus menyebut nama layanannya secara eksplisit:
+#
+#   docker compose --env-file ../../.env --profile demo up --build gateway-demo
+#
+# Jangan menjalankan gateway dan gateway-demo bersamaan karena keduanya
+# memakai port host 8000.
+#
+# POSTGRES_PASSWORD wajib diisi di .env dan tidak punya nilai default.
+# Kata sandi itu harus aman untuk URL, misalnya hasil openssl rand -hex 32,
+# karena Compose menyusun DATABASE_URL darinya. Jangan memakai karakter
+# @, :, /, ?, atau # pada kata sandi tersebut. Secret lain gateway juga
+# berasal dari .env dan tidak ditulis di file ini.
+
+x-gateway: &gateway
+  build:
+    context: ../..
+    dockerfile: deploy/docker/Dockerfile
+  env_file:
+    - ../../.env
+  ports:
+    - "127.0.0.1:8000:8000"
+  read_only: true
+  tmpfs:
+    - /tmp
+  cap_drop:
+    - ALL
+  security_opt:
+    - no-new-privileges:true
+  restart: unless-stopped
+  healthcheck:
+    test:
+      - CMD
+      - python
+      - -c
+      - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/live', timeout=3)"
+    interval: 30s
+    timeout: 5s
+    retries: 3
+    start_period: 10s
+  logging:
+    driver: json-file
+    options:
+      max-size: "10m"
+      max-file: "5"
+
+services:
+  gateway:
+    <<: *gateway
+    environment:
+      # Mengarah ke nama layanan Compose, bukan localhost. Nilai ini
+      # menimpa DATABASE_URL dan REDIS_URL dari env_file agar stack
+      # selalu konsisten dengan layanan di file ini.
+      DATABASE_URL: postgresql://app_runtime:${PDP_APP_RUNTIME_PASSWORD:?PDP_APP_RUNTIME_PASSWORD wajib diisi di .env}@postgres:5432/${POSTGRES_DB:-pdp_guard}
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+    networks:
+      - frontend
+      - backend
+
+  # Gateway saja untuk demo lokal. Profil demo dan nama layanan eksplisit
+  # mencegah PostgreSQL dan Redis ikut berjalan pada mode ini.
+  gateway-demo:
+    <<: *gateway
+    profiles: ["demo"]
+    networks:
+      - frontend
+
+  # Migrasi Alembic sebagai owner database, sekali jalan sebelum gateway.
+  # Gateway sendiri berjalan sebagai role app_runtime non-superuser.
+  migrate:
+    build:
+      context: ../..
+      dockerfile: deploy/docker/Dockerfile
+    env_file:
+      - ../../.env
+    environment:
+      PDP_MIGRATION_DATABASE_URL: postgresql://${POSTGRES_USER:-pdp_guard}:${POSTGRES_PASSWORD:?POSTGRES_PASSWORD wajib diisi di .env}@postgres:5432/${POSTGRES_DB:-pdp_guard}
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - backend
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-pdp_guard}
+      POSTGRES_USER: ${POSTGRES_USER:-pdp_guard}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD wajib diisi di .env}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-pdp_guard} -d $${POSTGRES_DB:-pdp_guard}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    cap_drop:
+      - ALL
+    # Entrypoint postgres:16-alpine mulai sebagai root lalu turun ke user
+    # postgres: butuh CHOWN/DAC_OVERRIDE/FOWNER untuk izin direktori data
+    # dan SETGID/SETUID untuk ganti user. Tanpa ini kontainer gagal start
+    # (chmod: Operation not permitted), terbukti di pengujian lokal Rafie
+    # 23 Des 2026. Gateway dan migrate tidak butuh cap_add apa pun.
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - FOWNER
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    networks:
+      - backend
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+  redis:
+    image: redis:7-alpine
+    # Append-only untuk vault tokenisasi dan rate limit. noeviction agar
+    # kunci vault tidak dibuang diam-diam saat memori penuh, melainkan
+    # penulisan gagal dan gateway dapat fail-closed.
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    cap_drop:
+      - ALL
+    # Entrypoint redis:7-alpine memakai setpriv untuk turun ke user redis
+    # dan chown direktori /data. Tanpa cap_add ini kontainer crash loop
+    # (setpriv: setresuid failed: Operation not permitted), terbukti di
+    # pengujian lokal Rafie 23 Des 2026.
+    cap_add:
+      - CHOWN
+      - DAC_OVERRIDE
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+    networks:
+      - backend
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+networks:
+  # Gateway memakai jaringan ini untuk egress ke provider upstream dan
+  # menerima trafik dari reverse proxy lewat port host localhost.
+  frontend:
+  # Khusus gateway ke PostgreSQL dan Redis. internal berarti layanan di
+  # jaringan ini tidak punya jalur keluar langsung ke internet.
+  backend:
+    internal: true
+
+volumes:
+  postgres-data:
+  redis-data:

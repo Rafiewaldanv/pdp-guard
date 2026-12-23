@@ -1,0 +1,26 @@
+policy_id: "id-banking-strict-v1"
+schema_version: 1
+mode: "enforce"
+on_detector_error: "fail_closed"
+require_upstream_zdr: true
+allowed_providers:
+  - "openai_enterprise_zdr"
+  - "anthropic_efs_zdr"
+  - "vertex_ai_enterprise"
+max_request_bytes: 1048576
+max_stream_buffer_chars: 128
+entities:
+  ID_NIK:          { action: "tokenize_request_only", enabled: true }
+  ID_NPWP_16:      { action: "redact", enabled: true }
+  ID_NPWP_15:      { action: "redact", enabled: true }
+  ID_PASSPORT:     { action: "redact", enabled: true }
+  ID_BPJS_CONTEXT: { action: "block_request", enabled: true }
+  ID_BANK_ACCOUNT: { action: "redact", enabled: true }
+  CREDIT_CARD:     { action: "block_request", enabled: true }
+  SECRET_HIGH_ENT: { action: "block_request", enabled: true }
+  PHONE_ID:        { action: "tokenize_request_only", enabled: true }
+  EMAIL:           { action: "tokenize_request_only", enabled: true }
+stream_guard:
+  cancel_upstream_on_leak: true
+  fallback_action: "terminate_stream_error_frame"
+custom_rules: []

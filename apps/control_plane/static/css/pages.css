@@ -1,0 +1,8 @@
+.otp-input{font-family:var(--font-mono);font-size:22px;letter-spacing:.35em;text-align:center}
+.policy-editor{font-family:var(--font-mono);font-size:12.5px;min-height:340px;line-height:1.6}
+.download-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.download-card .btn{margin-top:14px;margin-right:8px}
+.health-dot{width:9px;height:9px;border-radius:50%;background:var(--status-ok);display:inline-block;flex:none}
+.health-dot.down{background:var(--status-danger)}
+.quick-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hash-cell{max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

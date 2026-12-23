@@ -1,0 +1,27 @@
+@font-face{font-family:Inter;src:url(../fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Inter;src:url(../fonts/inter-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(../fonts/jetbrains-mono-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(../fonts/jetbrains-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+--bg-app:#f7f7f4;--bg-sidebar:#efefea;--surface-1:#ffffff;--surface-2:#f2f2ed;--surface-hover:#ecece5;
+--border-1:#d8d8d0;--border-2:#b9bbb0;
+--text-1:#1c1e1a;--text-2:#55584f;--text-3:#6b6e63;
+--accent-1:#14532d;--accent-hover:#0f4023;--accent-soft:#e6f0e9;--on-accent:#ffffff;
+--status-ok:#14532d;--status-ok-bg:#e6f0e9;--status-danger:#9b2226;--status-danger-bg:#fbeae9;
+--status-warn:#8a5a00;--status-warn-bg:#fdf3e0;--status-info:#1d4e6b;--status-info-bg:#e7eff4;
+--focus:#14532d;--radius:6px;--radius-sm:4px;
+--font-ui:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+--font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace;
+--sidebar-w:248px;--topbar-h:56px;
+}
+html[data-theme="dark"]{
+--bg-app:#141613;--bg-sidebar:#191b17;--surface-1:#1c1e1a;--surface-2:#24261f;--surface-hover:#2b2e26;
+--border-1:#3a3d35;--border-2:#565a4e;
+--text-1:#eceee8;--text-2:#b4b8ac;--text-3:#9aa091;
+--accent-1:#2e7d46;--accent-hover:#359455;--accent-soft:#213528;--on-accent:#ffffff;
+--status-ok:#9fd3ae;--status-ok-bg:#213528;--status-danger:#f2b8b5;--status-danger-bg:#3d2222;
+--status-warn:#ffd479;--status-warn-bg:#3a3018;--status-info:#a8cdea;--status-info-bg:#1e303c;
+--focus:#9fd3ae;
+}

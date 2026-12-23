@@ -1,0 +1,8 @@
+# Corpus dan tes berisi secret sintetis buatan generator untuk menguji
+# detector. Bukan kredensial asli.
+[allowlist]
+description = "Secret sintetis pada corpus dan tes"
+paths = [
+    '''tests/corpus/golden\.jsonl''',
+    '''tests/.*\.py''',
+]
