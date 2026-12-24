@@ -142,6 +142,7 @@ docs/UI_UX_RESEARCH_AND_DESIGN_SYSTEM.md.
 
 ```bash
 cp .env.example .env
+chmod 600 .env
 # isi POSTGRES_PASSWORD, PDP_APP_RUNTIME_PASSWORD, pepper, audit key,
 # JWT keys, dan KEK di .env
 cd deploy/docker
@@ -149,7 +150,40 @@ docker compose --env-file ../../.env up --build -d
 ```
 
 Compose menjalankan PostgreSQL, Redis, migrasi Alembic sekali jalan, lalu
-gateway sebagai role app_runtime. Demo gateway saja memakai profil demo:
+gateway sebagai role `app_runtime`.
+
+Cek status container dan endpoint kesehatan:
+
+```bash
+docker compose --env-file ../../.env ps -a
+# Pastikan postgres, redis, gateway berstatus healthy, dan migrate Exited (0)
+
+for u in /health/live /health/ready /dashboard; do
+  printf "%s -> " "$u"
+  curl -sS -o /dev/null -w "HTTP %{http_code}\n" "http://127.0.0.1:8000$u"
+done
+```
+
+Setelah ketiganya `HTTP 200`, buka dashboard di `http://127.0.0.1:8000/dashboard`.
+
+Lihat log jika ada layanan yang gagal naik:
+
+```bash
+docker compose --env-file ../../.env logs --tail=40 gateway
+docker compose --env-file ../../.env logs --tail=40 migrate
+```
+
+Mematikan stack:
+
+```bash
+# Matikan container tanpa menghapus data database/Redis
+docker compose --env-file ../../.env down
+
+# Reset penuh (HAPUS volume database dan Redis)
+docker compose --env-file ../../.env down -v
+```
+
+Demo gateway saja memakai profil demo:
 
 ```bash
 docker compose --env-file ../../.env --profile demo up --build gateway-demo
