@@ -20,10 +20,6 @@ SIEM, plugin NER dan OCR opsional, Helm, Terraform skeleton, dan SDK
 klien sudah ada. Batas yang belum terverifikasi di lingkungan pembuat
 dicatat apa adanya di docs/LAPORAN_AUDIT_FINAL.md.
 
-Evaluasi kelayakan: Timing 9,5/10, Portofolio 9,5/10, Risiko Teknis Solo
-6/10, Risiko Hukum dan Trust 7/10. Putusan Strong GO. Detail di
-docs/EVALUASI_KELAYAKAN.md.
-
 ## Prasyarat
 
 - Python 3.12 atau lebih baru, pip, dan venv.
