@@ -59,10 +59,10 @@ locals {
       publicly_access = false
     }
     redis = {
-      enabled        = var.redis_enabled
-      engine_version = var.redis_engine_version
-      node_type      = var.redis_node_type
-      tls_enabled    = true
+      enabled         = var.redis_enabled
+      engine_version  = var.redis_engine_version
+      node_type       = var.redis_node_type
+      tls_enabled     = true
       publicly_access = false
     }
     network = {
