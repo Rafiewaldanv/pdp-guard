@@ -20,7 +20,9 @@ ASSETS = [
     ("js/dom.js", "application/javascript"),
     ("js/icons.js", "application/javascript"),
     ("js/qr.js", "application/javascript"),
+    ("js/labels.js", "application/javascript"),
     ("js/components/ui.js", "application/javascript"),
+    ("js/components/chain.js", "application/javascript"),
     ("js/pages/auth.js", "application/javascript"),
     ("js/pages/overview.js", "application/javascript"),
     ("js/pages/keys.js", "application/javascript"),
@@ -30,9 +32,9 @@ ASSETS = [
     ("js/pages/compliance.js", "application/javascript"),
     ("js/pages/incidents.js", "application/javascript"),
     ("js/pages/team.js", "application/javascript"),
-    ("fonts/inter-400.woff2", "font/woff2"),
+    ("fonts/public-sans-var.woff2", "font/woff2"),
     ("fonts/jetbrains-mono-400.woff2", "font/woff2"),
-    ("fonts/OFL-Inter.txt", "text/plain"),
+    ("fonts/OFL-PublicSans.txt", "text/plain"),
 ]
 
 
@@ -113,7 +115,7 @@ def test_token_tidak_di_localstorage_dan_qr_lokal() -> None:
     qr_js = (STATIC / "js/qr.js").read_text(encoding="utf-8")
     assert "Kazuhiko Arase" in qr_js
     assert (STATIC / "js/LICENSE-qrcode.txt").exists()
-    assert (STATIC / "fonts/OFL-Inter.txt").exists()
+    assert (STATIC / "fonts/OFL-PublicSans.txt").exists()
     assert (STATIC / "fonts/OFL-JetBrainsMono.txt").exists()
 
 
@@ -145,3 +147,16 @@ def test_kontrak_field_ui_sesuai_schema_backend() -> None:
         "/admin/v1/incidents", "/admin/v1/users",
     ):
         assert endpoint in js, endpoint
+
+
+def test_label_hasil_audit_memakai_action_backend() -> None:
+    from typing import get_args
+
+    from packages.domain.audit import AuditRecord
+
+    js = "\n".join(
+        (STATIC / "js" / name).read_text(encoding="utf-8")
+        for name in ("labels.js", "pages/compliance.js")
+    )
+    for action in get_args(AuditRecord.model_fields["action"].annotation):
+        assert action in js, action

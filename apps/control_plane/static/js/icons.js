@@ -1,8 +1,8 @@
-// Ikon SVG monoline lokal, stroke 1.8, viewBox 24. Tanpa emoji, tanpa CDN.
+// Ikon SVG monoline lokal, stroke 1.6, viewBox 24. Tanpa emoji, tanpa CDN.
 const PATHS = {
   shield: "M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z M9.5 12l2 2 3.5-4",
   home: "M4 11l8-7 8 7 M6 9.5V20h12V9.5",
-  key: "M14 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M11 13l-7 7 M7 17l3 3 M4 20l2-2",
+  key: "M8 11a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M11.5 12.5L21 3 M16 8l3.5 3.5",
   policy: "M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5",
   server: "M4 5h16v6H4z M4 13h16v6H4z M7 8h.01 M7 16h.01",
   audit: "M5 4h14v16H5z M9 9h6 M9 13h6 M9 17h4",
@@ -27,7 +27,7 @@ export function icon(name, size = 18) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("width", size); svg.setAttribute("height", size);
   svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("fill", "none");
-  svg.setAttribute("stroke", "currentColor"); svg.setAttribute("stroke-width", "1.8");
+  svg.setAttribute("stroke", "currentColor"); svg.setAttribute("stroke-width", "1.6");
   svg.setAttribute("stroke-linecap", "round"); svg.setAttribute("stroke-linejoin", "round");
   svg.setAttribute("aria-hidden", "true");
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");

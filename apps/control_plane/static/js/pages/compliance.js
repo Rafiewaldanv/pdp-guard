@@ -1,79 +1,88 @@
 import { api, apiDownload } from "../api.js";
 import { clear, el, fmtNum } from "../dom.js";
 import { icon } from "../icons.js";
-import { canAudit, state } from "../state.js";
+import { canAudit } from "../state.js";
+import { OUTCOMES } from "../labels.js";
 import { alertBox, emptyState, loading, pageHead, toast } from "../components/ui.js";
 
+const ACTIONS = {
+  forwarded: "Permintaan diteruskan", shadow_forwarded: "Permintaan diamati", blocked: "Ditolak karena isinya",
+  rejected: "Ditolak karena aturan akses", upstream_error: OUTCOMES.gagal[0],
+};
 async function download(path, format, filename, btn) {
   btn.disabled = true;
   try {
     await apiDownload(path, { format }, filename);
-    toast(`Unduhan ${filename} dimulai.`);
+    toast(`${filename} diunduh`);
   } catch (err) { toast(err.message, "danger"); }
   finally { btn.disabled = false; }
 }
 function downloadBtn(label, path, format, filename) {
-  const btn = el("button", { class: "btn secondary", onclick: () => download(path, format, filename, btn) },
-    [icon("download", 16), label]);
+  const btn = el("button", { class: "btn secondary small", "aria-label": `Unduh ${filename}`, onclick: () => download(path, format, filename, btn) },
+    [icon("download", 18), label]);
   return btn;
 }
 export async function renderCompliance(root) {
   clear(root);
-  root.append(pageHead("Compliance Center",
-    "Paket bukti teknis untuk DPIA dan Record of Processing Activities, siap ditinjau PPDP."));
-  root.append(alertBox("warn", "Batas klaim yang jujur",
-    "PDP-Guard adalah technical control dan alat audit readiness. Ekspor ini adalah draf bukti teknis, bukan pengganti penilaian PPDP atau penasihat hukum, dan bukan jaminan bebas denda."));
+  root.append(pageHead("Bukti kepatuhan",
+    "Draf untuk ditinjau PPDP dan penasihat hukum"));
   if (!canAudit()) {
-    root.append(alertBox("warn", "Tidak ada akses ekspor",
-      `Role ${state.me?.role} tidak diizinkan mengekspor bukti kepatuhan menurut RBAC backend.`));
+    root.append(alertBox("warn", "Unduhan tidak terbuka untuk peran Anda",
+      "Pemilik, admin, dan auditor PPDP dapat mengunduhnya."));
     return;
   }
-  const preview = el("section", { class: "card" }, [
-    el("h2", { text: "Pratinjau ringkas" }), loading(),
-  ]);
-  root.append(el("div", { class: "download-grid" }, [
-    el("section", { class: "card download-card" }, [
-      el("h2", { text: "Paket bukti DPIA" }),
-      el("p", { class: "muted", text: "Tenant, policy, upstream, dan ringkasan audit untuk penilaian dampak pemrosesan AI. Format JSON, CSV, dan PDF." }),
-      downloadBtn("Unduh JSON", "/admin/v1/compliance/dpia-export", "json", "dpia-bundle.json"),
-      downloadBtn("Unduh CSV", "/admin/v1/compliance/dpia-export", "csv", "dpia-bundle.csv"),
-      downloadBtn("Unduh PDF", "/admin/v1/compliance/dpia-export", "pdf", "dpia-bundle.pdf"),
-    ]),
-    el("section", { class: "card download-card" }, [
-      el("h2", { text: "Record of Processing Activities" }),
-      el("p", { class: "muted", text: "Daftar aktivitas pemrosesan dan aliran transfer ke provider LLM. Format JSON dan CSV sesuai dukungan backend." }),
-      downloadBtn("Unduh JSON", "/admin/v1/compliance/ropa-export", "json", "ropa.json"),
-      downloadBtn("Unduh CSV", "/admin/v1/compliance/ropa-export", "csv", "ropa.csv"),
-    ]),
+  const lembar = (title, lines) => el("div", { class: "lembar", "aria-hidden": "true" },
+    [el("b", { text: title }), ...lines.split("").map((c) => {
+      const line = el("i", { class: c === "s" || c === "m" ? c : "" }); line.style.width = { a: "100%", b: "82%", c: "56%", s: "64%", m: "44%" }[c];
+      return line;
+    })]);
+  const preview = el("section", { class: "card" }, [el("h2", { text: "Isi berkas saat ini" }), loading()]);
+  const dpia = "/admin/v1/compliance/dpia-export"; const ropa = "/admin/v1/compliance/ropa-export";
+  root.append(el("div", { class: "berkas" }, [
+    el("section", { class: "card" }, [lembar("DPIA", "abcsabmabc"), el("div", {}, [
+      el("h2", { text: "Penilaian dampak (DPIA)" }),
+      el("p", { class: "muted", text: "Risiko pemakaian AI di organisasi Anda" }),
+      el("div", { class: "quick-actions" }, [
+        downloadBtn("PDF", dpia, "pdf", "dpia-bundle.pdf"), downloadBtn("CSV", dpia, "csv", "dpia-bundle.csv"),
+        downloadBtn("JSON", dpia, "json", "dpia-bundle.json"),
+      ]),
+    ])]),
+    el("section", { class: "card" }, [lembar("RoPA", "amasabasab"), el("div", {}, [
+      el("h2", { text: "Catatan pemrosesan (RoPA)" }),
+      el("p", { class: "muted", text: "Data apa diproses, dan dikirim ke mana" }),
+      el("div", { class: "quick-actions" }, [
+        downloadBtn("CSV", ropa, "csv", "ropa.csv"), downloadBtn("JSON", ropa, "json", "ropa.json"),
+      ]),
+    ])]),
   ]), preview);
   try {
     const bundle = await api("/admin/v1/compliance/dpia-export", {
       method: "POST", body: JSON.stringify({ format: "json" }),
     });
     clear(preview);
-    preview.append(el("h2", { text: "Pratinjau ringkas" }));
+    preview.append(el("h2", { text: "Isi berkas saat ini" }));
     const summary = bundle.audit_summary || bundle.summary || {};
     const entries = Object.entries(summary);
     if (!entries.length && !bundle.tenant) {
-      preview.append(emptyState("Pratinjau kosong",
-        "Belum ada ringkasan audit. Unduhan tetap dapat dibuat dan akan menjelaskan keadaan kosong apa adanya."));
+      preview.append(emptyState("Belum ada yang dirangkum",
+        "Berkas tetap bisa diunduh dan akan menyebut bahwa datanya kosong."));
       return;
     }
     const dl = el("dl", { class: "kv" });
-    if (bundle.tenant?.name) dl.append(el("dt", { text: "Tenant" }), el("dd", { text: bundle.tenant.name }));
+    if (bundle.tenant?.name) dl.append(el("dt", { text: "Organisasi" }), el("dd", { text: bundle.tenant.name }));
     for (const [k, v] of entries) {
-      dl.append(el("dt", { text: `Audit: ${k}` }), el("dd", { class: "num", text: fmtNum(v) }));
+      dl.append(el("dt", { text: ACTIONS[k] || k }), el("dd", { class: "num", text: fmtNum(v) }));
     }
     if (Array.isArray(bundle.policies)) {
-      dl.append(el("dt", { text: "Versi policy" }), el("dd", { class: "num", text: fmtNum(bundle.policies.length) }));
+      dl.append(el("dt", { text: "Versi kebijakan" }), el("dd", { class: "num", text: fmtNum(bundle.policies.length) }));
     }
     if (Array.isArray(bundle.upstream_transfers)) {
-      dl.append(el("dt", { text: "Transfer upstream" }), el("dd", { class: "num", text: fmtNum(bundle.upstream_transfers.length) }));
+      dl.append(el("dt", { text: "Penyedia AI terdaftar" }), el("dd", { class: "num", text: fmtNum(bundle.upstream_transfers.length) }));
     }
     preview.append(dl);
   } catch (err) {
     clear(preview);
-    preview.append(el("h2", { text: "Pratinjau ringkas" }),
-      alertBox("danger", "Pratinjau gagal dimuat", err.message));
+    preview.append(el("h2", { text: "Isi berkas saat ini" }),
+      alertBox("danger", "Isi berkas gagal dimuat", err.message));
   }
 }

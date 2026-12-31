@@ -5,6 +5,20 @@ API gateway modern, lalu keputusan desain yang diterapkan di
 `apps/control_plane/static/`. Tujuannya tampilan kelas produksi yang
 tenang, jujur, dan mudah diaudit, bukan pamer visual.
 
+> **Pembaruan tampilan, 31 Desember 2026.** Bagian ini menggantikan
+> palet, tipografi, radius, dan nama menu di bawah. Aturan keamanan,
+> RBAC, dan aksesibilitas tetap berlaku.
+>
+> - Dunia visual: dokumen resmi. Stabilo `#d9ef5f` menandai data pribadi,
+>   tinta sensor `#10150f` menutupnya, merah `#c8372d` menolaknya.
+> - Hijau `#0b5c3b` hanya untuk aksi utama. Semua nilai ada di `css/tokens.css`.
+> - Huruf: Public Sans variabel (OFL) untuk UI, JetBrains Mono untuk kode.
+> - Radius: kontrol 8px, kartu 14px, bilah sensor 2px.
+> - Gerak khas: bilah sensor menutup data di halaman masuk dan pita arus
+>   di Ringkasan. Semuanya mati saat pengguna meminta gerak dikurangi.
+> - Istilah backend diterjemahkan di `js/labels.js`. Nilai `action` audit
+>   di sana harus sama dengan `packages/domain/audit.py`.
+
 ## 1. Pola yang diambil dari referensi
 
 - Linear: chrome yang tenang, nyaris monokrom, satu warna aksen,

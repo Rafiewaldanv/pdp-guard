@@ -3,8 +3,8 @@ import { clear, el } from "./dom.js";
 import { icon } from "./icons.js";
 import { currentRoute, navigate } from "./router.js";
 import { PRIVILEGED, state } from "./state.js";
-import { badge, toast } from "./components/ui.js";
-import { mfaBadge, renderLogin, renderMfaSetup, renderRegister } from "./pages/auth.js";
+import { alertBox, brand, toast } from "./components/ui.js";
+import { renderLogin, renderMfaSetup, renderRegister } from "./pages/auth.js";
 import { renderOverview } from "./pages/overview.js";
 import { renderKeys } from "./pages/keys.js";
 import { renderPolicies } from "./pages/policies.js";
@@ -15,20 +15,20 @@ import { renderIncidents } from "./pages/incidents.js";
 import { renderAccount, renderTeam } from "./pages/team.js";
 
 const NAV = [
-  ["Utama", [["#/overview", "Ringkasan", "home"]]],
-  ["Gateway", [
-    ["#/api-keys", "API Keys", "key"],
-    ["#/policies", "Policies", "policy"],
-    ["#/upstreams", "Upstream Providers", "server"],
+  [null, [["#/overview", "Ringkasan", "home"]]],
+  ["Gerbang", [
+    ["#/api-keys", "Kunci API", "key"],
+    ["#/policies", "Kebijakan", "policy"],
+    ["#/upstreams", "Penyedia AI", "server"],
   ]],
   ["Kepatuhan", [
-    ["#/audit", "Audit Trail", "audit"],
-    ["#/compliance", "Compliance Center", "compliance"],
+    ["#/audit", "Jejak audit", "audit"],
     ["#/incidents", "Insiden", "incident"],
+    ["#/compliance", "Bukti kepatuhan", "download"],
   ]],
-  ["Tenant", [
-    ["#/team", "Tim dan RBAC", "users"],
-    ["#/account", "Akun dan Keamanan", "user"],
+  ["Organisasi", [
+    ["#/team", "Anggota tim", "users"],
+    ["#/account", "Akun saya", "user"],
   ]],
 ];
 const PAGES = {
@@ -47,11 +47,21 @@ function applyTheme() {
   try { theme = localStorage.getItem("pdp_theme") || "light"; } catch { /* abaikan */ }
   document.documentElement.dataset.theme = theme === "dark" ? "dark" : "light";
 }
-function toggleTheme() {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  try { localStorage.setItem("pdp_theme", next); } catch { /* abaikan */ }
-  render();
+function themeButton() {
+  const btn = el("button", { class: "icon-btn", onclick: () => {
+    const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    try { localStorage.setItem("pdp_theme", next); } catch { /* abaikan */ }
+    document.documentElement.dataset.theme = next;
+    sync();
+  } });
+  function sync() {
+    const dark = document.documentElement.dataset.theme === "dark";
+    const label = dark ? "Pakai tampilan terang" : "Pakai tampilan gelap";
+    btn.setAttribute("aria-label", label); btn.title = label;
+    btn.replaceChildren(icon(dark ? "sun" : "moon"));
+  }
+  sync();
+  return btn;
 }
 async function healthState() {
   try {
@@ -63,15 +73,10 @@ async function healthState() {
 }
 function shell(route, content) {
   const sidebar = el("aside", { class: "sidebar", id: "sidebar", "aria-label": "Navigasi utama" });
-  sidebar.append(el("div", { class: "brand" }, [
-    el("div", { class: "brand-name" }, [
-      el("span", { class: "brand-mark" }, [icon("shield", 16)]), "PDP-Guard",
-    ]),
-    el("p", { class: "brand-sub", text: "Control Plane" }),
-  ]));
+  sidebar.append(el("div", { class: "brand" }, [brand()]));
   const nav = el("nav", { class: "nav" });
   for (const [group, items] of NAV) {
-    nav.append(el("p", { class: "nav-group", text: group }));
+    if (group) nav.append(el("p", { class: "nav-group", text: group }));
     for (const [href, label, iconName] of items) {
       nav.append(el("a", {
         href, class: `#${route}` === href ? "active" : "",
@@ -79,48 +84,36 @@ function shell(route, content) {
       }, [icon(iconName), label]));
     }
   }
-  sidebar.append(nav, el("div", { class: "sidebar-foot" }, [
-    el("p", { text: "Technical control dan audit readiness." }),
-    el("p", { text: "Bukan jaminan bebas denda." }),
-  ]));
   const scrim = el("div", { class: "scrim hidden" });
-  const menuBtn = el("button", { class: "icon-btn menu-btn", "aria-label": "Buka menu navigasi",
-    "aria-expanded": "false", onclick: () => {
-      const open = sidebar.classList.toggle("open");
-      scrim.classList.toggle("hidden", !open);
-      menuBtn.setAttribute("aria-expanded", String(open));
-    } }, [icon("menu")]);
-  scrim.addEventListener("click", () => {
-    sidebar.classList.remove("open"); scrim.classList.add("hidden");
-    menuBtn.setAttribute("aria-expanded", "false");
+  const setMenu = (open) => {
+    sidebar.classList.toggle("open", open);
+    scrim.classList.toggle("hidden", !open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    if (open) nav.querySelector("a").focus();
+  };
+  const menuBtn = el("button", { class: "icon-btn menu-btn", "aria-label": "Buka menu", "aria-controls": "sidebar",
+    "aria-expanded": "false", onclick: () => setMenu(true) }, [icon("menu")]);
+  scrim.addEventListener("click", () => setMenu(false));
+  sidebar.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && sidebar.classList.contains("open")) { setMenu(false); menuBtn.focus(); }
   });
-  const healthDot = el("span", { class: "health-dot", "aria-hidden": "true" });
-  const healthText = el("span", { class: "small muted health-text", text: "Memeriksa gateway..." });
+  sidebar.append(nav, el("div", { class: "sidebar-foot" }, [
+    el("button", { class: "keluar", onclick: async () => {
+      await logout(); toast("Anda sudah keluar"); navigate("#/login");
+    } }, [icon("logout"), "Keluar"]),
+    themeButton(),
+  ]));
+  // Keadaan gerbang hanya disebut saat ada masalah.
+  const gateAlert = el("div", { role: "status" });
   healthState().then((ok) => {
-    healthDot.classList.toggle("down", !ok);
-    healthText.textContent = ok ? "Gateway siap" : "Gateway belum siap";
+    if (!ok) gateAlert.append(alertBox("danger", "Gerbang bermasalah", "Permintaan ke AI mungkin tidak terkirim. Hubungi operator."));
   });
-  const dark = document.documentElement.dataset.theme === "dark";
-  const topbar = el("header", { class: "topbar" }, [
-    menuBtn,
-    el("div", { class: "tenant-chip" }, [
-      el("span", { class: "small muted tenant-label", text: "Tenant" }),
-      el("span", { class: "mono", title: state.me?.tenant_id || "", text: (state.me?.tenant_id || "").slice(0, 13) }),
-      badge(state.me?.role || "-", "info"),
-      mfaBadge(state.me),
-    ]),
-    el("div", { class: "spacer" }),
-    el("div", { class: "tenant-chip", role: "status" }, [healthDot, healthText]),
-    el("button", { class: "icon-btn", "aria-label": dark ? "Mode terang" : "Mode gelap",
-      title: dark ? "Mode terang" : "Mode gelap", onclick: toggleTheme },
-      [icon(dark ? "sun" : "moon")]),
-    el("button", { class: "btn secondary small", onclick: async () => {
-      await logout(); toast("Anda sudah keluar."); navigate("#/login");
-    } }, [icon("logout", 16), "Keluar"]),
-  ]);
   return el("div", { class: "shell" }, [
     sidebar, scrim,
-    el("div", { class: "main" }, [topbar, el("main", { class: "content", id: "main" }, [content])]),
+    el("div", { class: "main" }, [
+      el("header", { class: "topbar" }, [menuBtn, brand()]),
+      el("main", { class: "content", id: "main" }, [gateAlert, content]),
+    ]),
   ]);
 }
 async function render() {
@@ -148,3 +141,9 @@ setUnauthorizedHandler(() => {
 });
 window.addEventListener("hashchange", render);
 render();
+// Hash dipakai untuk rute, jadi tautan lewati harus memindahkan fokus sendiri.
+document.querySelector(".skip-link").addEventListener("click", (e) => {
+  e.preventDefault();
+  const main = document.getElementById("main");
+  if (main) { main.tabIndex = -1; main.focus(); }
+});

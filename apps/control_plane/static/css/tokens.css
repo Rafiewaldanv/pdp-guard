@@ -1,27 +1,29 @@
-@font-face{font-family:Inter;src:url(../fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:Inter;src:url(../fonts/inter-500.woff2) format("woff2");font-weight:500;font-display:swap}
-@font-face{font-family:Inter;src:url(../fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
-@font-face{font-family:Inter;src:url(../fonts/inter-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Public Sans";src:url(../fonts/public-sans-var.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(../fonts/jetbrains-mono-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"JetBrains Mono";src:url(../fonts/jetbrains-mono-500.woff2) format("woff2");font-weight:500;font-display:swap}
+/* Dunia produk: dokumen resmi. Stabilo menandai data pribadi, tinta menutupnya. */
 :root{
---bg-app:#f7f7f4;--bg-sidebar:#efefea;--surface-1:#ffffff;--surface-2:#f2f2ed;--surface-hover:#ecece5;
---border-1:#d8d8d0;--border-2:#b9bbb0;
---text-1:#1c1e1a;--text-2:#55584f;--text-3:#6b6e63;
---accent-1:#14532d;--accent-hover:#0f4023;--accent-soft:#e6f0e9;--on-accent:#ffffff;
---status-ok:#14532d;--status-ok-bg:#e6f0e9;--status-danger:#9b2226;--status-danger-bg:#fbeae9;
---status-warn:#8a5a00;--status-warn-bg:#fdf3e0;--status-info:#1d4e6b;--status-info-bg:#e7eff4;
---focus:#14532d;--radius:6px;--radius-sm:4px;
---font-ui:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+--bg-app:#f5f6f3;--surface-1:#ffffff;--surface-2:#eef0eb;--surface-hover:#f3f5f0;
+--border-1:rgba(16,21,15,.1);--border-2:#80887c;
+--text-1:#10150f;--text-2:#4b5349;--text-3:#626a5f;
+--accent-1:#0b5c3b;--accent-hover:#08482e;--accent-soft:#e0eee6;--on-accent:#ffffff;
+--stabilo:#d9ef5f;--on-stabilo:#10150f;--sensor:#10150f;--on-sensor:#d9ef5f;--polos:#cfd5c9;--tolak:#c8372d;
+--status-ok:#0b5c3b;--status-ok-bg:#e0eee6;--status-danger:#a3231b;--status-danger-bg:#fae6e3;
+--status-warn:#7a4c00;--status-warn-bg:#fbeecf;--status-info:#24506f;--status-info-bg:#e3edf3;
+--tepi:#10150f;--tepi-2:#232a21;--tepi-text:#eef1ea;--tepi-text-2:#a5aea0;
+--focus:#0b5c3b;--radius:14px;--radius-sm:8px;
+--font-ui:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
 --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace;
---sidebar-w:248px;--topbar-h:56px;
+--ease:cubic-bezier(.22,1,.36,1);--sidebar-w:256px;--topbar-h:60px;
 }
 html[data-theme="dark"]{
---bg-app:#141613;--bg-sidebar:#191b17;--surface-1:#1c1e1a;--surface-2:#24261f;--surface-hover:#2b2e26;
---border-1:#3a3d35;--border-2:#565a4e;
---text-1:#eceee8;--text-2:#b4b8ac;--text-3:#9aa091;
---accent-1:#2e7d46;--accent-hover:#359455;--accent-soft:#213528;--on-accent:#ffffff;
---status-ok:#9fd3ae;--status-ok-bg:#213528;--status-danger:#f2b8b5;--status-danger-bg:#3d2222;
---status-warn:#ffd479;--status-warn-bg:#3a3018;--status-info:#a8cdea;--status-info-bg:#1e303c;
---focus:#9fd3ae;
+color-scheme:dark;
+--bg-app:#141714;--surface-1:#1b1f1b;--surface-2:#262b25;--surface-hover:#212620;
+--border-1:rgba(236,239,233,.1);--border-2:#747d70;
+--text-1:#eceee9;--text-2:#b0b8ab;--text-3:#929b8d;
+--accent-1:#86d3a7;--accent-hover:#a0e0bc;--accent-soft:#1f3529;--on-accent:#0b1a12;
+--sensor:#e9ede4;--on-sensor:#10150f;--polos:#4b5348;--tolak:#ec6f64;
+--status-ok:#9adbb5;--status-ok-bg:#1f3529;--status-danger:#f3b0a9;--status-danger-bg:#412220;
+--status-warn:#f0cc80;--status-warn-bg:#3a2f16;--status-info:#a9cde5;--status-info-bg:#1e303c;
+--tepi:#0d100d;--focus:#d9ef5f;
 }

@@ -6,8 +6,8 @@ export function badge(text, kind = "") {
 }
 export function alertBox(kind, title, body) {
   return el("div", { class: `alert ${kind}`.trim(), role: kind === "danger" ? "alert" : "status" }, [
-    el("strong", { text: title }),
-    body ? el("p", { class: "small", text: body }) : null,
+    icon(kind === "ok" ? "check" : "alert", 20),
+    el("div", {}, [el("strong", { text: title }), body ? el("p", { text: body }) : null]),
   ]);
 }
 export function field(label, input, hint) {
@@ -26,6 +26,22 @@ export function selectInput(id, options, value) {
   if (value !== undefined) sel.value = value;
   return sel;
 }
+// Pilihan bersegmen. options: [nilai, label, jumlah?]. Memanggil onPick(nilai).
+export function segmented(label, options, value, onPick) {
+  const buttons = options.map(([v, text, count]) => el("button", {
+    type: "button", "aria-pressed": String(v === value),
+    onclick: () => {
+      options.forEach(([o], i) => buttons[i].setAttribute("aria-pressed", String(o === v)));
+      onPick(v);
+    },
+  }, [text, count === undefined ? null : el("span", { class: "num", text: count })]));
+  return el("div", { class: "ruas", role: "group", "aria-label": label }, buttons);
+}
+export function brand() {
+  return el("div", { class: "brand-name" }, [
+    el("span", { class: "brand-mark", "aria-hidden": "true" }, [el("i"), el("i"), el("i")]), "PDP-Guard",
+  ]);
+}
 export function emptyState(title, body, action) {
   return el("div", { class: "empty" }, [
     el("h3", { text: title }), el("p", { text: body }), action || null,
@@ -33,7 +49,7 @@ export function emptyState(title, body, action) {
 }
 export function loading() {
   return el("div", { class: "loading", role: "status" }, [
-    el("span", { class: "spinner", "aria-hidden": "true" }), " Memuat data...",
+    el("span", { class: "sr", text: "Memuat data" }), el("i"), el("i"), el("i"),
   ]);
 }
 export function dataTable(headers, rows) {
@@ -41,7 +57,7 @@ export function dataTable(headers, rows) {
     el("th", { class: h.num ? "num" : "", scope: "col", text: h.label })))]);
   const tbody = el("tbody", {}, rows.map((cells) =>
     el("tr", {}, cells.map((cell, i) =>
-      el("td", { class: headers[i]?.num ? "num" : "" },
+      el("td", { class: headers[i]?.num ? "num" : "", "data-label": headers[i]?.label },
         [cell?.nodeType ? cell : String(cell ?? "-")])))));
   return el("div", { class: "table-wrap" }, [el("table", {}, [thead, tbody])]);
 }
@@ -96,9 +112,9 @@ export function toast(message, kind = "") {
   if (!stack) { stack = el("div", { class: "toast-stack", "aria-live": "polite" }); document.body.append(stack); }
   const node = el("div", { class: `toast ${kind}`.trim(), role: "status", text: message });
   stack.append(node);
-  setTimeout(() => node.remove(), 5200);
+  setTimeout(() => node.remove(), 6000);
 }
-export async function copyText(text, label = "Tersalin ke clipboard.") {
+export async function copyText(text, label = "Tersalin") {
   try { await navigator.clipboard.writeText(text); toast(label); }
   catch { toast("Gagal menyalin. Salin manual dari kotak teks.", "danger"); }
 }

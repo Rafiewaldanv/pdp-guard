@@ -126,7 +126,7 @@ admin selain setup MFA.
 ## Control Plane UI
 
 Dashboard di `/dashboard` adalah SPA modular Vanilla ES Modules tanpa
-CDN dan tanpa Node runtime. Semua aset, termasuk font Inter dan
+CDN dan tanpa Node runtime. Semua aset, termasuk font Public Sans dan
 JetBrains Mono berlisensi OFL, disajikan lokal dari
 `apps/control_plane/static/` di bawah CSP ketat. Halaman yang tersedia:
 masuk dengan langkah MFA progresif, daftar tenant, setup MFA dengan QR
